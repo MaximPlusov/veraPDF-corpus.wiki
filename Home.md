@@ -1,4 +1,3 @@
-## ISO 32000-1
 [veraPDF test suite 6-2-2-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/ISO%2032000-1/veraPDF%20test%20suite%206-2-2-t01-fail-a.pdf): Wrong /N entry in the embedded ICC profile stream used as a destination output profile in the OutputIntent dictionary
 
 [veraPDF test suite 6-2-3-2-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/ISO%2032000-1/veraPDF%20test%20suite%206-2-3-2-t01-fail-b.pdf): Invalid /N entry in the ICCBased colour space (N=4 for the RGB-based ICC profile)
@@ -9,10 +8,8 @@
 
 [veraPDF test suite 6-8-3-3-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/ISO%2032000-1/veraPDF%20test%20suite%206-8-3-3-t01-fail-b.pdf): The conforming file has invalid logical structure. First page has Span structure element, but second page not contain any structure elements. The value of /StructParents element for second page isn't present in the /ParentTree.
 
-## ISO 32000-2
 [veraPDF test suite 6-1-3-t04-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/ISO%2032000-2/veraPDF%20test%20suite%206-1-3-t04-fail-b.pdf): The Info key is absent in the trailer dictionary while the PieceInfo entry is present in the document catalog dictionary
 
-## Metadata Fixer
 [veraPDF_MF 1.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/Metadata%20Fixer/veraPDF_MF%201.pdf)
 [veraPDF_MF 10.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/Metadata%20Fixer/veraPDF_MF%2010.pdf)
 [veraPDF_MF 11.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/Metadata%20Fixer/veraPDF_MF%2011.pdf)
@@ -45,9 +42,6 @@
 [veraPDF_MF 7.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/Metadata%20Fixer/veraPDF_MF%207.pdf)
 [veraPDF_MF 8.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/Metadata%20Fixer/veraPDF_MF%208.pdf)
 [veraPDF_MF 9.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/Metadata%20Fixer/veraPDF_MF%209.pdf)
-## PDF_A-1a
-## PDF_A-1a/6.3 Fonts
-## PDF_A-1a/6.3 Fonts/6.3.8 Unicode character maps
 [veraPDF test suite 6-3-8-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1a/6.3%20Fonts/6.3.8%20Unicode%20character%20maps/veraPDF%20test%20suite%206-3-8-t01-fail-a.pdf): Type 1 font where not all glyph names of the glyphs referenced are contained in the Adobe standard Latin character set does not include a ToUnicode entry
 
 [veraPDF test suite 6-3-8-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1a/6.3%20Fonts/6.3.8%20Unicode%20character%20maps/veraPDF%20test%20suite%206-3-8-t01-fail-b.pdf): Type 1 font where not all glyph names of the glyphs referenced are contained in the Symbol set does not include a ToUnicode entry
@@ -76,13 +70,8 @@
 
 [veraPDF test suite 6-3-8-t01-pass-j.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1a/6.3%20Fonts/6.3.8%20Unicode%20character%20maps/veraPDF%20test%20suite%206-3-8-t01-pass-j.pdf): Symbolic TrueType font is used, the font dictionary includes a ToUnicode entry
 
-## PDF_A-1a/6.7 Metadata
-## PDF_A-1a/6.7 Metadata/6.7.11 Version and conformance level identification
 [veraPDF test suite 6-7-11-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1a/6.7%20Metadata/6.7.11%20Version%20and%20conformance%20level%20identification/veraPDF%20test%20suite%206-7-11-t01-fail-a.pdf): The value of pdfaid:conformance is not A in the PDF/A identification schema
 
-## PDF_A-1a/6.8 Logical structure
-## PDF_A-1a/6.8 Logical structure/6.8.2 Tagged PDF
-## PDF_A-1a/6.8 Logical structure/6.8.2 Tagged PDF/6.8.2.2 Mark information dictionary
 [veraPDF test suite 6-8-2-2-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1a/6.8%20Logical%20structure/6.8.2%20Tagged%20PDF/6.8.2.2%20Mark%20information%20dictionary/veraPDF%20test%20suite%206-8-2-2-t01-fail-a.pdf): The document catalog dictionary does not contain a MarkInfo dictionary
 
 [veraPDF test suite 6-8-2-2-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1a/6.8%20Logical%20structure/6.8.2%20Tagged%20PDF/6.8.2.2%20Mark%20information%20dictionary/veraPDF%20test%20suite%206-8-2-2-t01-fail-b.pdf): The document catalog dictionary includes a MarkInfo dictionary whose sole entry, /Marked has value false
@@ -91,18 +80,14 @@
 
 [veraPDF test suite 6-8-2-2-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1a/6.8%20Logical%20structure/6.8.2%20Tagged%20PDF/6.8.2.2%20Mark%20information%20dictionary/veraPDF%20test%20suite%206-8-2-2-t01-pass-a.pdf): The document catalog dictionary includes a MarkInfo dictionary whose sole entry, Marked have value true
 
-## PDF_A-1a/6.8 Logical structure/6.8.3 Artifacts
-## PDF_A-1a/6.8 Logical structure/6.8.3 Artifacts/6.8.3.3 Structure hierarchy
 [veraPDF test suite 6-8-3-3-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1a/6.8%20Logical%20structure/6.8.3%20Artifacts/6.8.3.3%20Structure%20hierarchy/veraPDF%20test%20suite%206-8-3-3-t01-fail-a.pdf): The structure tree root entry is missing in the catalog dictionary
 
 [veraPDF test suite 6-8-3-3-t03-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1a/6.8%20Logical%20structure/6.8.3%20Artifacts/6.8.3.3%20Structure%20hierarchy/veraPDF%20test%20suite%206-8-3-3-t03-fail-a.pdf): A circular mapping shall not exist
 
-## PDF_A-1a/6.8 Logical structure/6.8.3 Artifacts/6.8.3.4 Structure types
 [veraPDF test suite 6-8-3-4-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1a/6.8%20Logical%20structure/6.8.3%20Artifacts/6.8.3.4%20Structure%20types/veraPDF%20test%20suite%206-8-3-4-t01-fail-a.pdf): A Structure element uses a non-standart type and the StructTreeRoot does not contain the RoleMap
 
 [veraPDF test suite 6-8-3-4-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1a/6.8%20Logical%20structure/6.8.3%20Artifacts/6.8.3.4%20Structure%20types/veraPDF%20test%20suite%206-8-3-4-t01-pass-a.pdf): All non-standard structure types are mapped to standard ones via RoleMap in the StructTreeRoot dictionary
 
-## PDF_A-1a/6.8 Logical structure/6.8.4 Natural language specification
 [veraPDF test suite 6-8-4-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1a/6.8%20Logical%20structure/6.8.4%20Natural%20language%20specification/veraPDF%20test%20suite%206-8-4-t01-fail-a.pdf): Primary language tag of Lang entry contains digits
 
 [veraPDF test suite 6-8-4-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1a/6.8%20Logical%20structure/6.8.4%20Natural%20language%20specification/veraPDF%20test%20suite%206-8-4-t01-fail-b.pdf): Subtag of Lang entry contains digits
@@ -123,9 +108,6 @@
 
 [veraPDF test suite 6-8-4-t01-pass-e.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1a/6.8%20Logical%20structure/6.8.4%20Natural%20language%20specification/veraPDF%20test%20suite%206-8-4-t01-pass-e.pdf): A Lang entry is present in a structure element dictionary; language code and country code are represented using lowercase letters (case insensitive)
 
-## PDF_A-1b
-## PDF_A-1b/6.1 File structure
-## PDF_A-1b/6.1 File structure/6.1.10 Filters
 [veraPDF test suite 6-1-10-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.1%20File%20structure/6.1.10%20Filters/veraPDF%20test%20suite%206-1-10-t01-fail-a.pdf): LZW compression used in content stream
 
 [veraPDF test suite 6-1-10-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.1%20File%20structure/6.1.10%20Filters/veraPDF%20test%20suite%206-1-10-t01-fail-b.pdf): LZW compression used in ICC profile
@@ -134,7 +116,6 @@
 
 [veraPDF test suite 6-1-10-t01-fail-d.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.1%20File%20structure/6.1.10%20Filters/veraPDF%20test%20suite%206-1-10-t01-fail-d.pdf): LZW compression used for private data. A stream reffered from Catalog dictionary by /XXData key
 
-## PDF_A-1b/6.1 File structure/6.1.12 Implementation limits
 [veraPDF test suite 6-1-12-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.1%20File%20structure/6.1.12%20Implementation%20limits/veraPDF%20test%20suite%206-1-12-t01-fail-a.pdf): Integer value out of range. Contains -2157483648 value in /Widths entry
 
 [veraPDF test suite 6-1-12-t02-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.1%20File%20structure/6.1.12%20Implementation%20limits/veraPDF%20test%20suite%206-1-12-t02-fail-c.pdf): Number value out of range. Contains 60000.1 Tz in page content stream
@@ -190,7 +171,6 @@
 
 [veraPDF test suite 6-1-12-t10-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.1%20File%20structure/6.1.12%20Implementation%20limits/veraPDF%20test%20suite%206-1-12-t10-fail-b.pdf): Maximum value of a CID (65535) is exceeded, but CID is not referenced
 
-## PDF_A-1b/6.1 File structure/6.1.2 File header
 [veraPDF test suite 6-1-2-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.1%20File%20structure/6.1.2%20File%20header/veraPDF%20test%20suite%206-1-2-t01-fail-a.pdf): File header not compliant with PDF/A: the file does not start with % character
 
 [veraPDF test suite 6-1-2-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.1%20File%20structure/6.1.2%20File%20header/veraPDF%20test%20suite%206-1-2-t01-fail-b.pdf): File header not compliant with PDF/A: the file header is incorrect
@@ -205,7 +185,6 @@
 
 [veraPDF test suite 6-1-2-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.1%20File%20structure/6.1.2%20File%20header/veraPDF%20test%20suite%206-1-2-t02-pass-a.pdf): File is a valid PDF/A-1b document: the comment following the file header contains ANSI characters after the first four binary bytes
 
-## PDF_A-1b/6.1 File structure/6.1.3 File trailer
 [veraPDF test suite 6-1-3-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.1%20File%20structure/6.1.3%20File%20trailer/veraPDF%20test%20suite%206-1-3-t01-fail-a.pdf): ID is missing in the last trailer
 
 [veraPDF test suite 6-1-3-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.1%20File%20structure/6.1.3%20File%20trailer/veraPDF%20test%20suite%206-1-3-t01-pass-a.pdf): File is a valid PDF/A-1b document: ID is missing in all trailers except for the last one
@@ -214,7 +193,6 @@
 
 [veraPDF test suite 6-1-3-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.1%20File%20structure/6.1.3%20File%20trailer/veraPDF%20test%20suite%206-1-3-t02-pass-a.pdf): File is a valid PDF/A-1b document: Linearized file: ID  is missing in the last trailer dictionary, but is present in the first page trailer
 
-## PDF_A-1b/6.1 File structure/6.1.4 Cross reference table
 [veraPDF test suite 6-1-4-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.1%20File%20structure/6.1.4%20Cross%20reference%20table/veraPDF%20test%20suite%206-1-4-t01-fail-a.pdf): Cross reference subsection is incorrectly formatted: the first subsection has extra spaces between the starting object number and the range
 
 [veraPDF test suite 6-1-4-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.1%20File%20structure/6.1.4%20Cross%20reference%20table/veraPDF%20test%20suite%206-1-4-t01-fail-b.pdf): Cross reference subsection is incorrectly formatted: the last subsection has extra spaces between the starting object number and the range
@@ -227,7 +205,6 @@
 
 [veraPDF test suite 6-1-4-t03-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.1%20File%20structure/6.1.4%20Cross%20reference%20table/veraPDF%20test%20suite%206-1-4-t03-pass-b.pdf): File is a valid PDF/A-1b document: Object, whose offset is not referenced in the cross reference table, contains invalid hexadecimal string. 
 
-## PDF_A-1b/6.1 File structure/6.1.5 Document information dictionary
 [veraPDF test suite 6-1-5-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t01-fail-a.pdf): Document information dictionary is not consistent with the document XMP metadata: Title mismatch between Info dictionary and XMP metadata. 
 
 [veraPDF test suite 6-1-5-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t01-fail-b.pdf): Document information dictionary is not consistent with the document XMP metadata: Author mismatch between Info dictionary and XMP metadata. 
@@ -256,21 +233,16 @@
 
 [veraPDF test suite 6-1-5-t02-pass-d.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t02-pass-d.pdf): File is a valid PDF/A-1b document: /Title entity in the document information dictionary is an indirect object with null as value; equivalent to the absence of this entity
 
-## PDF_A-1b/6.1 File structure/6.1.6 String objects
 [veraPDF test suite 6-1-6-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.1%20File%20structure/6.1.6%20String%20objects/veraPDF%20test%20suite%206-1-6-t01-fail-a.pdf): One of the string objects in hexadecimal format contain odd number of non-white-space characters
 
 [veraPDF test suite 6-1-6-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.1%20File%20structure/6.1.6%20String%20objects/veraPDF%20test%20suite%206-1-6-t01-fail-b.pdf): One string objects in hexadecimal format contain non-white-space symbols outside the range 0 to 9, A to F or a to f
 
 [veraPDF test suite 6-1-6-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.1%20File%20structure/6.1.6%20String%20objects/veraPDF%20test%20suite%206-1-6-t01-pass-a.pdf): File is a valid PDF/A-1b document: All String objects in hexadecimal format have even number of non-white-space characters in the range 0 to 9, A to F or a to f
 
-## PDF_A-1b/6.1 File structure/6.1.8 Indirect objects
 [veraPDF test suite 6-1-8-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.1%20File%20structure/6.1.8%20Indirect%20objects/veraPDF%20test%20suite%206-1-8-t01-fail-a.pdf): 'endobj' not preceded by EOF marker in object. The object is referenced only from cross reference table and is not accessible from the document root
 
-## PDF_A-1b/6.2 Graphics
-## PDF_A-1b/6.2 Graphics/6.2.10 Content streams
 [veraPDF test suite 6-2-10-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.2%20Graphics/6.2.10%20Content%20streams/veraPDF%20test%20suite%206-2-10-t02-pass-a.pdf): File is a valid PDF/A-1b document: Named XObject present in a resources dictionary, but is not referenced from the associated content stream; this XObject contains unknow operators in the content stream
 
-## PDF_A-1b/6.2 Graphics/6.2.2 Output intent
 [veraPDF test suite 6-2-2-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.2%20Graphics/6.2.2%20Output%20intent/veraPDF%20test%20suite%206-2-2-t01-pass-a.pdf): File is a valid PDF/A-1b document: Document contains Output Intent with valid ICC profile
 
 [veraPDF test suite 6-2-2-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.2%20Graphics/6.2.2%20Output%20intent/veraPDF%20test%20suite%206-2-2-t02-fail-a.pdf): OutputConditionIdentifier does not specify a standard production condition, and DestOutputProfile entry is not present in the OutputIntent dictionary
@@ -279,10 +251,8 @@
 
 [veraPDF test suite 6-2-2-t03-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.2%20Graphics/6.2.2%20Output%20intent/veraPDF%20test%20suite%206-2-2-t03-fail-b.pdf): Embedded ICC profile contains incorrect value for colorSpace entry 
 
-## PDF_A-1b/6.2 Graphics/6.2.3.2 ICCBased colour spaces
 [veraPDF test suite 6-2-3-2-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.2%20Graphics/6.2.3.2%20ICCBased%20colour%20spaces/veraPDF%20test%20suite%206-2-3-2-t01-pass-a.pdf): File is a valid PDF/A-1b document: ICCBased colour spaces contain valid embedded ICC profile streams
 
-## PDF_A-1b/6.2 Graphics/6.2.3.3 Uncalibrated color space
 [veraPDF test suite 6-2-3-3-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.2%20Graphics/6.2.3.3%20Uncalibrated%20color%20space/veraPDF%20test%20suite%206-2-3-3-t01-fail-a.pdf): DeviceRGB colour space is used for inline image; PDF/A-1 OutputIntent uses a CMYK-based output ICC profile
 
 [veraPDF test suite 6-2-3-3-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.2%20Graphics/6.2.3.3%20Uncalibrated%20color%20space/veraPDF%20test%20suite%206-2-3-3-t01-fail-b.pdf): DeviceRGB colour space is used in a Form XObject; PDF/A-1 OutputIntent uses a CMYK-based output ICC profile
@@ -355,17 +325,14 @@
 
 [veraPDF test suite 6-2-3-3-t03-pass-k.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.2%20Graphics/6.2.3.3%20Uncalibrated%20color%20space/veraPDF%20test%20suite%206-2-3-3-t03-pass-k.pdf): A uncolored tiling pattern is unsed for page description in combination with the DeviceRGB color space. The document does not contain output intent. Both the page content stream and the pattern dictionary define DefaultRGB entry pointing to an ICC-based color space
 
-## PDF_A-1b/6.2 Graphics/6.2.3.4 Separation and DeviceN colour spaces
 [veraPDF test suite 6-2-3-4-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.2%20Graphics/6.2.3.4%20Separation%20and%20DeviceN%20colour%20spaces/veraPDF%20test%20suite%206-2-3-4-t01-pass-a.pdf): File is a valid PDF/A-1b document: DeviceN color space with DeviceCMYK alternate is used in presence of CMYK-based output ICC profile
 
 [veraPDF test suite 6-2-3-4-t01-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.2%20Graphics/6.2.3.4%20Separation%20and%20DeviceN%20colour%20spaces/veraPDF%20test%20suite%206-2-3-4-t01-pass-b.pdf): File is a valid PDF/A-1b document: Separation color space with DeviceCMYK alternate is used in presence of CMYK-based output ICC profile
 
-## PDF_A-1b/6.2 Graphics/6.2.4 Images
 [veraPDF test suite 6-2-4-t03-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.2%20Graphics/6.2.4%20Images/veraPDF%20test%20suite%206-2-4-t03-fail-a.pdf): Inline image contains the Interpolate key, which has value true
 
 [veraPDF test suite 6-2-4-t03-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.2%20Graphics/6.2.4%20Images/veraPDF%20test%20suite%206-2-4-t03-pass-a.pdf): File is a valid PDF/A-1b document: Image dictionary contains the Interpolate key, which has false as value
 
-## PDF_A-1b/6.2 Graphics/6.2.5 Form XObjects
 [veraPDF test suite 6-2-5-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.2%20Graphics/6.2.5%20Form%20XObjects/veraPDF%20test%20suite%206-2-5-t02-fail-a.pdf): Document contains a form XObject with Subtype2 key, which has value PS
 
 [veraPDF test suite 6-2-5-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.2%20Graphics/6.2.5%20Form%20XObjects/veraPDF%20test%20suite%206-2-5-t02-pass-a.pdf): File is a valid PDF/A-1b document: A named XObject is present in a resources dictionary, but is not referenced from the associated content stream; Document contains XObject with Subtype2 key, which have PS as value 
@@ -374,34 +341,28 @@
 
 [veraPDF test suite 6-2-5-t03-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.2%20Graphics/6.2.5%20Form%20XObjects/veraPDF%20test%20suite%206-2-5-t03-pass-a.pdf): File is a valid PDF/A-1b document: A named XObject is present in a resources dictionary, but is not referenced from the associated content stream; the XObject dictionary contains the PS key
 
-## PDF_A-1b/6.2 Graphics/6.2.8 Extended graphics state
 [veraPDF test suite 6-2-8-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.2%20Graphics/6.2.8%20Extended%20graphics%20state/veraPDF%20test%20suite%206-2-8-t02-pass-a.pdf): File is a valid PDF/A-1b document: A ExtGState dictionary contains the TR2 key with value Default
 
 [veraPDF test suite 6-2-8-t03-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.2%20Graphics/6.2.8%20Extended%20graphics%20state/veraPDF%20test%20suite%206-2-8-t03-fail-a.pdf): An ExtGState dictionary contains the RI key with "Custom" values
 
 [veraPDF test suite 6-2-8-t03-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.2%20Graphics/6.2.8%20Extended%20graphics%20state/veraPDF%20test%20suite%206-2-8-t03-pass-a.pdf): File is a valid PDF/A-1b document: A ExtGState dictionarys contains the RI key with a RelativeColorimetric, AbsoluteColorimetric, Perceptual and Saturation Default values
 
-## PDF_A-1b/6.2 Graphics/6.2.9 Rendering intents
 [veraPDF test suite 6-2-9-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.2%20Graphics/6.2.9%20Rendering%20intents/veraPDF%20test%20suite%206-2-9-t01-fail-a.pdf): Inline image contains Intent entry with "Custom" value
 
 [veraPDF test suite 6-2-9-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.2%20Graphics/6.2.9%20Rendering%20intents/veraPDF%20test%20suite%206-2-9-t01-pass-a.pdf): File is a valid PDF/A-1b document: Content stream contains ri operator with RelativeColorimetric, AbsoluteColorimetric, Perceptual and Saturation values
 
 [veraPDF test suite 6-2-9-t01-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.2%20Graphics/6.2.9%20Rendering%20intents/veraPDF%20test%20suite%206-2-9-t01-pass-b.pdf): File is a valid PDF/A-1b document: Inline images are contains Intent entries with RelativeColorimetric, AbsoluteColorimetric, Perceptual and Saturation values
 
-## PDF_A-1b/6.3 Fonts
-## PDF_A-1b/6.3 Fonts/6.3.3.1 General
 [veraPDF test suite 6-3-3-1-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.3%20Fonts/6.3.3.1%20General/veraPDF%20test%20suite%206-3-3-1-t01-fail-a.pdf): Ordering entries in CIDSystemInfo and CMap dictionaries are not compatible
 
 [veraPDF test suite 6-3-3-1-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.3%20Fonts/6.3.3.1%20General/veraPDF%20test%20suite%206-3-3-1-t01-fail-b.pdf): Registry entries in CIDSystemInfo and CMap dictionaries are not compatible
 
 [veraPDF test suite 6-3-3-1-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.3%20Fonts/6.3.3.1%20General/veraPDF%20test%20suite%206-3-3-1-t01-pass-a.pdf): File is a valid PDF/A-1b document: Document contains compatible CIDSystemInfo entries
 
-## PDF_A-1b/6.3 Fonts/6.3.3.2 CIDFonts
 [veraPDF test suite 6-3-3-2-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.3%20Fonts/6.3.3.2%20CIDFonts/veraPDF%20test%20suite%206-3-3-2-t01-pass-a.pdf): File is a valid PDF/A-1b document: Embedded Type 2 CIDFont which is used with text rendering mode 3, does not contain a CIDToGIDMap entry
 
 [veraPDF test suite 6-3-3-2-t01-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.3%20Fonts/6.3.3.2%20CIDFonts/veraPDF%20test%20suite%206-3-3-2-t01-pass-b.pdf): File is a valid PDF/A-1b document: Embedded Type 2 CIDFont contain a CIDToGIDMap entry. The value of CIDToGIDMap is a name Identity
 
-## PDF_A-1b/6.3 Fonts/6.3.5 Font subsets
 [6-3-5-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.3%20Fonts/6.3.5%20Font%20subsets/6-3-5-t02-fail-a.pdf): The FontDescriptor of Type 1 font does not contain a CharSet
 
 [6-3-5-t02-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.3%20Fonts/6.3.5%20Font%20subsets/6-3-5-t02-fail-b.pdf): The FontDescriptor of Type 1 font contains a CharSet which value is an empty string
@@ -418,12 +379,10 @@
 
 [6-3-5-t03-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.3%20Fonts/6.3.5%20Font%20subsets/6-3-5-t03-fail-c.pdf): The FontDescriptor of CIDFont contains an empty CIDSet stream
 
-## PDF_A-1b/6.3 Fonts/6.3.6 Font metrics
 [veraPDF test suite 6-3-6-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.3%20Fonts/6.3.6%20Font%20metrics/veraPDF%20test%20suite%206-3-6-t01-fail-a.pdf): Width information for rendered glyphs is incosistent in Type3 font
 
 [veraPDF test suite 6-3-6-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.3%20Fonts/6.3.6%20Font%20metrics/veraPDF%20test%20suite%206-3-6-t01-pass-a.pdf): File is a valid PDF/A-1b document: In embedded font, which not used for rendering, the glyphs width information are not consistent in the font dictionary and in the embedded font program 
 
-## PDF_A-1b/6.4 Transparency
 [veraPDF test suite 6-4-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.4%20Transparency/veraPDF%20test%20suite%206-4-t01-pass-a.pdf): SMask key is present in an ExtGState dictionary with value None
 
 [veraPDF test suite 6-4-t02-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.4%20Transparency/veraPDF%20test%20suite%206-4-t02-fail-b.pdf): A Group object with an S key with a value of Transparency is included in a page dictionary
@@ -432,23 +391,16 @@
 
 [veraPDF test suite 6-4-t03-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.4%20Transparency/veraPDF%20test%20suite%206-4-t03-pass-b.pdf): The CA and ca keys are present in an ExtGState objects with 1.0000001 and 0.9999999 values
 
-## PDF_A-1b/6.5 Annotations
-## PDF_A-1b/6.5 Annotations/6.5.3 Annotation dictionaries
 [veraPDF test suite 6-5-3-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.5%20Annotations/6.5.3%20Annotation%20dictionaries/veraPDF%20test%20suite%206-5-3-t01-fail-a.pdf): Widget annotation has FT key with a value of Btn, the value of the N key is appearance stream
 
 [veraPDF test suite 6-5-3-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.5%20Annotations/6.5.3%20Annotation%20dictionaries/veraPDF%20test%20suite%206-5-3-t01-pass-a.pdf): Widget annotation has FT key with a value of Btn, the value of the N key is appearance subdictionary
 
-## PDF_A-1b/6.6 Actions
-## PDF_A-1b/6.6 Actions/6.6.1 General
 [veraPDF test suite 6-6-1-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.6%20Actions/6.6.1%20General/veraPDF%20test%20suite%206-6-1-t01-fail-a.pdf): Hide action not allowed in annotation
 
 [veraPDF test suite 6-6-1-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.6%20Actions/6.6.1%20General/veraPDF%20test%20suite%206-6-1-t02-pass-a.pdf): Bookmarks contains allowed Named actions 
 
-## PDF_A-1b/6.6 Actions/6.6.2 Trigger events
 [veraPDF test suite 6-6-2-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.6%20Actions/6.6.2%20Trigger%20events/veraPDF%20test%20suite%206-6-2-t01-fail-a.pdf): A Widget annotation dictionary shall not include an AA entry for an additional-actions dictionary
 
-## PDF_A-1b/6.7 Metadata
-## PDF_A-1b/6.7 Metadata/6.7.11 Version and conformance level identification
 [veraPDF test suite 6-7-11-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.7%20Metadata/6.7.11%20Version%20and%20conformance%20level%20identification/veraPDF%20test%20suite%206-7-11-t02-fail-a.pdf): Required "part" property is missing in the PDF/A identification schema
 
 [veraPDF test suite 6-7-11-t03-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.7%20Metadata/6.7.11%20Version%20and%20conformance%20level%20identification/veraPDF%20test%20suite%206-7-11-t03-fail-a.pdf): Required "conformance" property is missing in the PDF/A identification schema
@@ -457,7 +409,6 @@
 
 [veraPDF test suite 6-7-11-t05-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.7%20Metadata/6.7.11%20Version%20and%20conformance%20level%20identification/veraPDF%20test%20suite%206-7-11-t05-fail-a.pdf): Wrong prefix is used for a PDF/A Identification Schema
 
-## PDF_A-1b/6.7 Metadata/6.7.2 Properties
 [veraPDF test suite 6-7-2-t03-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.7%20Metadata/6.7.2%20Properties/veraPDF%20test%20suite%206-7-2-t03-fail-a.pdf): The property "Author" is not permitted in XMP Basic schema in XMP 2004
 
 [veraPDF test suite 6-7-2-t03-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.7%20Metadata/6.7.2%20Properties/veraPDF%20test%20suite%206-7-2-t03-fail-b.pdf): The property "Description" is not permitted in XMP Basic schema in XMP 2004
@@ -1192,10 +1143,8 @@
 
 [veraPDF test suite 6-7-2-t18-pass-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.7%20Metadata/6.7.2%20Properties/veraPDF%20test%20suite%206-7-2-t18-pass-c.pdf): The property "GPSDifferential" is permitted in EXIF Schema for EXIF-specific Properties in XMP 2004
 
-## PDF_A-1b/6.7 Metadata/6.7.3 Document information dictionary
 [veraPDF test suite 6-7-3-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.7%20Metadata/6.7.3%20Document%20information%20dictionary/veraPDF%20test%20suite%206-7-3-t01-fail-a.pdf): Author mismatch between Info dictionary and XMP metadata. dc:creator contains more than one entry
 
-## PDF_A-1b/6.7 Metadata/6.7.8 Extension schemas
 [veraPDF test suite 6-7-8-t04-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.7%20Metadata/6.7.8%20Extension%20schemas/veraPDF%20test%20suite%206-7-8-t04-fail-a.pdf): A PDF/A Field Schema namespace prefix is not "pdfaField"
 
 [veraPDF test suite 6-7-8-t05-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.7%20Metadata/6.7.8%20Extension%20schemas/veraPDF%20test%20suite%206-7-8-t05-fail-a.pdf): A PDF/A Property Schema namespace prefix is not "pdfaProperty"
@@ -1204,7 +1153,6 @@
 
 [veraPDF test suite 6-7-8-t07-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.7%20Metadata/6.7.8%20Extension%20schemas/veraPDF%20test%20suite%206-7-8-t07-fail-a.pdf): A PDF/A ValueType Schema namespace prefix is not "pdfaType"
 
-## PDF_A-1b/6.7 Metadata/6.7.9 Validation
 [veraPDF test suite 6-7-9-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.7%20Metadata/6.7.9%20Validation/veraPDF%20test%20suite%206-7-9-t01-pass-a.pdf): rdf:about entries are different in the document Metadata
 
 [veraPDF test suite 6-7-9-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.7%20Metadata/6.7.9%20Validation/veraPDF%20test%20suite%206-7-9-t02-pass-a.pdf): rdf:about is different in the page Metadata
@@ -1249,7 +1197,6 @@
 
 [veraPDF test suite 6-7-9-t04-pass-t.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.7%20Metadata/6.7.9%20Validation/veraPDF%20test%20suite%206-7-9-t04-pass-t.pdf): File is a valid PDF/A-1b document: the PDF document contains a valid XMP Metadata package in UTF-32 BE encoding with the corresponding byte order marker. The value of "begin" attribute is specified in double quotes
 
-## PDF_A-1b/6.9 Interactive Forms
 [veraPDF test suite 6-9-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.9%20Interactive%20Forms/veraPDF%20test%20suite%206-9-t01-fail-a.pdf): Text form field doesn't have an appereance dictionary
 
 [veraPDF test suite 6-9-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.9%20Interactive%20Forms/veraPDF%20test%20suite%206-9-t01-fail-b.pdf): Signature form field doesn't have an appereance dictionary
@@ -1258,11 +1205,6 @@
 
 [veraPDF test suite 6-9-t01-fail-d.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-1b/6.9%20Interactive%20Forms/veraPDF%20test%20suite%206-9-t01-fail-d.pdf): Button form field doesn't have an appereance dictionary
 
-## PDF_A-2a
-## PDF_A-2a/6.2 Graphics
-## PDF_A-2a/6.2 Graphics/6.2.11 Fonts
-## PDF_A-2a/6.2 Graphics/6.2.11 Fonts/6.2.11.7 Unicode character maps
-## PDF_A-2a/6.2 Graphics/6.2.11 Fonts/6.2.11.7 Unicode character maps/6.2.11.7.3 Level A conformance
 [veraPDF test suite 6-2-11-7-3-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2a/6.2%20Graphics/6.2.11%20Fonts/6.2.11.7%20Unicode%20character%20maps/6.2.11.7.3%20Level%20A%20conformance/veraPDF%20test%20suite%206-2-11-7-3-t01-fail-a.pdf): The character is mapped to a code in the Unicode Private Use Area, an ActualText entry is not present for this character
 
 [veraPDF test suite 6-2-11-7-3-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2a/6.2%20Graphics/6.2.11%20Fonts/6.2.11.7%20Unicode%20character%20maps/6.2.11.7.3%20Level%20A%20conformance/veraPDF%20test%20suite%206-2-11-7-3-t01-fail-b.pdf): One of the characters is mapped to a code in the Unicode Private Use Area, an ActualText entry is present in a property list of marked-content sequence but for another character
@@ -1283,31 +1225,22 @@
 
 [veraPDF test suite 6-2-11-7-3-t01-pass-e.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2a/6.2%20Graphics/6.2.11%20Fonts/6.2.11.7%20Unicode%20character%20maps/6.2.11.7.3%20Level%20A%20conformance/veraPDF%20test%20suite%206-2-11-7-3-t01-pass-e.pdf): The character is mapped to a code in the Unicode Private Use Area, an ActualText entry is present in a property list of marked-content sequence in separate Span after Span with MCID property
 
-## PDF_A-2a/6.6 Metadata
-## PDF_A-2a/6.6 Metadata/6.6.4 Version and conformance level identification
 [veraPDF test suite 6-6-4-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2a/6.6%20Metadata/6.6.4%20Version%20and%20conformance%20level%20identification/veraPDF%20test%20suite%206-6-4-t01-fail-a.pdf): "conformance" property is empty in the PDF/A identification schema
 
-## PDF_A-2a/6.7 Logical structure
-## PDF_A-2a/6.7 Logical structure/6.7.2 Tagged PDF
-## PDF_A-2a/6.7 Logical structure/6.7.2 Tagged PDF/6.7.2.2 Mark information dictionary
 [veraPDF test suite 6-7-2-2-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2a/6.7%20Logical%20structure/6.7.2%20Tagged%20PDF/6.7.2.2%20Mark%20information%20dictionary/veraPDF%20test%20suite%206-7-2-2-t01-fail-a.pdf): The document catalog dictionary does not contain a MarkInfo dictionary
 
 [veraPDF test suite 6-7-2-2-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2a/6.7%20Logical%20structure/6.7.2%20Tagged%20PDF/6.7.2.2%20Mark%20information%20dictionary/veraPDF%20test%20suite%206-7-2-2-t01-fail-b.pdf): The document catalog dictionary includes a MarkInfo dictionary containing an entry Marked whose value is false
 
 [veraPDF test suite 6-7-2-2-t01-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2a/6.7%20Logical%20structure/6.7.2%20Tagged%20PDF/6.7.2.2%20Mark%20information%20dictionary/veraPDF%20test%20suite%206-7-2-2-t01-fail-c.pdf): The document catalog dictionary includes a MarkInfo dictionary, an entry Marked is missing
 
-## PDF_A-2a/6.7 Logical structure/6.7.3 Artefacts
-## PDF_A-2a/6.7 Logical structure/6.7.3 Artefacts/6.7.3.3 Structure hierarchy
 [veraPDF test suite 6-7-3-3-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2a/6.7%20Logical%20structure/6.7.3%20Artefacts/6.7.3.3%20Structure%20hierarchy/veraPDF%20test%20suite%206-7-3-3-t01-fail-a.pdf): The structure tree root entry is missing in the catalog dictionary
 
 [veraPDF test suite 6-7-3-3-t03-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2a/6.7%20Logical%20structure/6.7.3%20Artefacts/6.7.3.3%20Structure%20hierarchy/veraPDF%20test%20suite%206-7-3-3-t03-fail-a.pdf): A circular mapping shall not exist
 
-## PDF_A-2a/6.7 Logical structure/6.7.3 Artefacts/6.7.3.4 Structure types
 [veraPDF test suite 6-7-3-4-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2a/6.7%20Logical%20structure/6.7.3%20Artefacts/6.7.3.4%20Structure%20types/veraPDF%20test%20suite%206-7-3-4-t01-fail-a.pdf): A Structure element uses a non-standard type and the StructTreeRoot does not contain the RoleMap
 
 [veraPDF test suite 6-7-3-4-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2a/6.7%20Logical%20structure/6.7.3%20Artefacts/6.7.3.4%20Structure%20types/veraPDF%20test%20suite%206-7-3-4-t01-pass-a.pdf): All non-standard structure types are mapped to standard ones via RoleMap in the StructTreeRoot dictionary
 
-## PDF_A-2a/6.7 Logical structure/6.7.4 Natural language specification
 [veraPDF test suite 6-7-4-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2a/6.7%20Logical%20structure/6.7.4%20Natural%20language%20specification/veraPDF%20test%20suite%206-7-4-t01-fail-a.pdf): Primary language tag of Lang entry contains digits
 
 [veraPDF test suite 6-7-4-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2a/6.7%20Logical%20structure/6.7.4%20Natural%20language%20specification/veraPDF%20test%20suite%206-7-4-t01-fail-b.pdf): A Lang entry contains other delimiter than hyphen
@@ -1326,14 +1259,10 @@
 
 [veraPDF test suite 6-7-4-t01-pass-e.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2a/6.7%20Logical%20structure/6.7.4%20Natural%20language%20specification/veraPDF%20test%20suite%206-7-4-t01-pass-e.pdf): A Lang entry is present in a structure element dictionary; language code and country code are represented using lowercase letters (case insensitive)
 
-## PDF_A-2b
-## PDF_A-2b/6.1 File structure
-## PDF_A-2b/6.1 File structure/6.1.10 Inline image dictionaries
 [veraPDF test suite 6-1-10-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.1%20File%20structure/6.1.10%20Inline%20image%20dictionaries/veraPDF%20test%20suite%206-1-10-t01-fail-a.pdf): LZW compression used in Inline Image; the F entry has value "LZW" in the Inline Image dictionary
 
 [veraPDF test suite 6-1-10-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.1%20File%20structure/6.1.10%20Inline%20image%20dictionaries/veraPDF%20test%20suite%206-1-10-t01-fail-b.pdf): LZW compression used in Inline Image; the F entry has value "LZWDecode" in the Inline Image dictionary
 
-## PDF_A-2b/6.1 File structure/6.1.12 Permissions
 [veraPDF test suite 6-1-12-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.1%20File%20structure/6.1.12%20Permissions/veraPDF%20test%20suite%206-1-12-t01-fail-a.pdf): The permissions dictionary contains keys other than UR3 and DocMDP
 
 [veraPDF test suite 6-1-12-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.1%20File%20structure/6.1.12%20Permissions/veraPDF%20test%20suite%206-1-12-t01-pass-a.pdf): The key UR3 is present in a permission dictionary
@@ -1346,7 +1275,6 @@
 
 [veraPDF test suite 6-1-12-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.1%20File%20structure/6.1.12%20Permissions/veraPDF%20test%20suite%206-1-12-t02-pass-a.pdf): The Signature References dictionary does not contain any of the keys DigestLocation, DigestMethod, and DigestValue
 
-## PDF_A-2b/6.1 File structure/6.1.13 Implementation limits
 [veraPDF test suite 6-1-13-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.1%20File%20structure/6.1.13%20Implementation%20limits/veraPDF%20test%20suite%206-1-13-t01-fail-a.pdf): Integer value out of range. Contains -2157483648 value in /Widths entry
 
 [veraPDF test suite 6-1-13-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.1%20File%20structure/6.1.13%20Implementation%20limits/veraPDF%20test%20suite%206-1-13-t01-fail-b.pdf): Integer value out of range. Contains 2157483648 value in content stream
@@ -1383,7 +1311,6 @@
 
 [veraPDF test suite 6-1-13-t10-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.1%20File%20structure/6.1.13%20Implementation%20limits/veraPDF%20test%20suite%206-1-13-t10-fail-a.pdf): Character identifier greater than 65535
 
-## PDF_A-2b/6.1 File structure/6.1.2 File header
 [veraPDF test suite 6-1-2-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.1%20File%20structure/6.1.2%20File%20header/veraPDF%20test%20suite%206-1-2-t01-fail-a.pdf): Invalid file header: %PDF-2.0
 
 [veraPDF test suite 6-1-2-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.1%20File%20structure/6.1.2%20File%20header/veraPDF%20test%20suite%206-1-2-t01-fail-b.pdf): The file header does not begin at zero offset
@@ -1404,7 +1331,6 @@
 
 [veraPDF test suite 6-1-2-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.1%20File%20structure/6.1.2%20File%20header/veraPDF%20test%20suite%206-1-2-t02-pass-a.pdf): The file is a valid PDF/A-2b document: the comment following the file header contains ANSI characters after the first four binary bytes
 
-## PDF_A-2b/6.1 File structure/6.1.3 File trailer
 [veraPDF test suite 6-1-3-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.1%20File%20structure/6.1.3%20File%20trailer/veraPDF%20test%20suite%206-1-3-t01-fail-a.pdf): The file trailer dictionary not contain the ID keyword
 
 [veraPDF test suite 6-1-3-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.1%20File%20structure/6.1.3%20File%20trailer/veraPDF%20test%20suite%206-1-3-t01-fail-b.pdf): The file trailer dictionary contain the ID keyword whose value is not File Identifiers as defined in ISO 32000-1:2008, 14.4
@@ -1415,21 +1341,17 @@
 
 [veraPDF test suite 6-1-3-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.1%20File%20structure/6.1.3%20File%20trailer/veraPDF%20test%20suite%206-1-3-t02-fail-a.pdf): The keyword Encrypt is present in the trailer dictionary
 
-## PDF_A-2b/6.1 File structure/6.1.4 Cross reference table
 [veraPDF test suite 6-1-4-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.1%20File%20structure/6.1.4%20Cross%20reference%20table/veraPDF%20test%20suite%206-1-4-t01-fail-a.pdf): Cross reference subsection is incorrectly formatted: the xref keyword and the following cross reference subsection header are separated by the SPACE and the EOL marker
 
 [veraPDF test suite 6-1-4-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.1%20File%20structure/6.1.4%20Cross%20reference%20table/veraPDF%20test%20suite%206-1-4-t01-fail-b.pdf): Cross reference subsection is incorrectly formatted: the xref keyword and the following cross reference subsection header are separated by two LF characters
 
-## PDF_A-2b/6.1 File structure/6.1.5 Document information dictionary
 [veraPDF test suite 6-1-5-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.1%20File%20structure/6.1.5%20Document%20information%20dictionary/veraPDF%20test%20suite%206-1-5-t01-pass-a.pdf): The file is a valid PDF/A-2b document: Document information dictionary is not consistent with the document XMP metadata
 
-## PDF_A-2b/6.1 File structure/6.1.6 String objects
 [veraPDF test suite 6-1-6-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.1%20File%20structure/6.1.6%20String%20objects/veraPDF%20test%20suite%206-1-6-t01-fail-a.pdf): A string object in hexadecimal format contains odd number of non-white-space characters
 
 [veraPDF test suite 6-1-6-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.1%20File%20structure/6.1.6%20String%20objects/veraPDF%20test%20suite%206-1-6-t01-pass-a.pdf)
 [veraPDF test suite 6-1-6-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.1%20File%20structure/6.1.6%20String%20objects/veraPDF%20test%20suite%206-1-6-t02-fail-a.pdf): Several string objects in hexadecimal format contain non-white-space symbols outside the range 0 to 9, A to F or a to f
 
-## PDF_A-2b/6.1 File structure/6.1.7.1 General
 [veraPDF test suite 6-1-7-1-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.1%20File%20structure/6.1.7.1%20General/veraPDF%20test%20suite%206-1-7-1-t01-fail-a.pdf): The stream keyword is followed by a CARRIAGE RETURN (0Dh)
 
 [veraPDF test suite 6-1-7-1-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.1%20File%20structure/6.1.7.1%20General/veraPDF%20test%20suite%206-1-7-1-t01-fail-b.pdf): The stream keyword has extra white-space character before EOL marker
@@ -1444,12 +1366,10 @@
 
 [veraPDF test suite 6-1-7-1-t04-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.1%20File%20structure/6.1.7.1%20General/veraPDF%20test%20suite%206-1-7-1-t04-fail-c.pdf): A stream dictionary contains the F, FFilter, FDecodeParams keys
 
-## PDF_A-2b/6.1 File structure/6.1.8 Name objects
 [veraPDF test suite 6-1-8-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.1%20File%20structure/6.1.8%20Name%20objects/veraPDF%20test%20suite%206-1-8-t01-fail-a.pdf): The colorant name in a DeviceN colour space is not a valid UTF-8 string
 
 [veraPDF test suite 6-1-8-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.1%20File%20structure/6.1.8%20Name%20objects/veraPDF%20test%20suite%206-1-8-t01-fail-b.pdf): The colorant name in a Separation colour space is not a valid UTF-8 string
 
-## PDF_A-2b/6.1 File structure/6.1.9 Indirect objects
 [veraPDF test suite 6-1-9-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.1%20File%20structure/6.1.9%20Indirect%20objects/veraPDF%20test%20suite%206-1-9-t01-fail-a.pdf): The object number and generation number are not separated by a single white-space character
 
 [veraPDF test suite 6-1-9-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.1%20File%20structure/6.1.9%20Indirect%20objects/veraPDF%20test%20suite%206-1-9-t02-fail-a.pdf): The generation number and obj keyword are not separated by a single white-space character
@@ -1464,8 +1384,6 @@
 
 [veraPDF test suite 6-1-9-t04-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.1%20File%20structure/6.1.9%20Indirect%20objects/veraPDF%20test%20suite%206-1-9-t04-fail-b.pdf): The endobj keyword is not followed by an EOL marker
 
-## PDF_A-2b/6.2 Graphics
-## PDF_A-2b/6.2 Graphics/6.2.10 Transparency
 [veraPDF test suite 6-2-10-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.10%20Transparency/veraPDF%20test%20suite%206-2-10-t01-fail-a.pdf): The ExtGState contains the /ca key with value 0.5 and is used for rendering on the page. The page blending color space is not defined. The document does not contain any GTS_PDFA1 output intent.
 
 [veraPDF test suite 6-2-10-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.10%20Transparency/veraPDF%20test%20suite%206-2-10-t01-fail-b.pdf): The ExtGState contains the /CA key with value 0.5 and is used for rendering on the page. The page blending color space is not defined. The document does not contain any GTS_PDFA1 output intent.
@@ -1578,9 +1496,6 @@
 
 [veraPDF test suite 6-2-10-t07-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.10%20Transparency/veraPDF%20test%20suite%206-2-10-t07-pass-a.pdf):  A page contains a transparent object (Image XObject); the Transparency group on page level defines device-independ color space entry; PDF/A-1 OutputIntent uses an RGB-based output ICC profile
 
-## PDF_A-2b/6.2 Graphics/6.2.11 Fonts
-## PDF_A-2b/6.2 Graphics/6.2.11 Fonts/6.2.11.3 Composite fonts
-## PDF_A-2b/6.2 Graphics/6.2.11 Fonts/6.2.11.3 Composite fonts/6.2.11.3.1 General
 [veraPDF test suite 6-2-11-3-1-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.3%20Composite%20fonts/6.2.11.3.1%20General/veraPDF%20test%20suite%206-2-11-3-1-t01-fail-a.pdf): Registry values in CIDSystemInfo dictionaries of the CIDFont and CMap are not the same
 
 [veraPDF test suite 6-2-11-3-1-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.3%20Composite%20fonts/6.2.11.3.1%20General/veraPDF%20test%20suite%206-2-11-3-1-t01-fail-b.pdf): Ordering values in CIDSystemInfo dictionaries of the CIDFont and CMap are not the same
@@ -1595,7 +1510,6 @@
 
 [veraPDF test suite 6-2-11-3-1-t01-pass-d.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.3%20Composite%20fonts/6.2.11.3.1%20General/veraPDF%20test%20suite%206-2-11-3-1-t01-pass-d.pdf): The value of the Supplement key in the CIDSystemInfo dictionary of the CIDFont is less than the value of the Supplement key in the CIDSystemInfo dictionary of the CMap
 
-## PDF_A-2b/6.2 Graphics/6.2.11 Fonts/6.2.11.3 Composite fonts/6.2.11.3.2 CIDFonts
 [veraPDF test suite 6-2-11-3-2-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.3%20Composite%20fonts/6.2.11.3.2%20CIDFonts/veraPDF%20test%20suite%206-2-11-3-2-t01-fail-a.pdf): The CIDFont dictionary contains a CIDToGIDMap entry but its value is not Identity
 
 [veraPDF test suite 6-2-11-3-2-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.3%20Composite%20fonts/6.2.11.3.2%20CIDFonts/veraPDF%20test%20suite%206-2-11-3-2-t01-fail-b.pdf): The CIDFont dictionary does not contain a CIDToGIDMap entry
@@ -1604,7 +1518,6 @@
 
 [veraPDF test suite 6-2-11-3-2-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.3%20Composite%20fonts/6.2.11.3.2%20CIDFonts/veraPDF%20test%20suite%206-2-11-3-2-t01-pass-a.pdf): The CIDFont dictionary contains a CIDToGIDMap entry that is the name Identity
 
-## PDF_A-2b/6.2 Graphics/6.2.11 Fonts/6.2.11.3 Composite fonts/6.2.11.3.3 CMaps
 [veraPDF test suite 6-2-11-3-3-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.3%20Composite%20fonts/6.2.11.3.3%20CMaps/veraPDF%20test%20suite%206-2-11-3-3-t01-fail-a.pdf): The CMap is not embedded in the file and not listed in ISO 32000-1:2008, 9.7.5.2 Table 118
 
 [veraPDF test suite 6-2-11-3-3-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.3%20Composite%20fonts/6.2.11.3.3%20CMaps/veraPDF%20test%20suite%206-2-11-3-3-t01-pass-a.pdf): The CMap is listed in ISO 32000-1:2008, 9.7.5.2 Table 118 and not embedded in the file
@@ -1619,8 +1532,6 @@
 
 [veraPDF test suite 6-2-11-3-3-t03-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.3%20Composite%20fonts/6.2.11.3.3%20CMaps/veraPDF%20test%20suite%206-2-11-3-3-t03-pass-a.pdf): The CMap references other CMap which is listed in ISO 32000-1:2008, 9.7.5.2 Table 118
 
-## PDF_A-2b/6.2 Graphics/6.2.11 Fonts/6.2.11.4 Embedding
-## PDF_A-2b/6.2 Graphics/6.2.11 Fonts/6.2.11.4 Embedding/6.2.11.4.1 General
 [veraPDF test suite 6-2-11-4-1-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.4%20Embedding/6.2.11.4.1%20General/veraPDF%20test%20suite%206-2-11-4-1-t01-fail-a.pdf): Type1 font that is used for rendering is not embedded
 
 [veraPDF test suite 6-2-11-4-1-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.4%20Embedding/6.2.11.4.1%20General/veraPDF%20test%20suite%206-2-11-4-1-t01-fail-b.pdf): MMType1 font that is used for rendering is not embedded
@@ -1641,7 +1552,6 @@
 
 [veraPDF test suite 6-2-11-4-1-t02-fail-e.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.4%20Embedding/6.2.11.4.1%20General/veraPDF%20test%20suite%206-2-11-4-1-t02-fail-e.pdf): Embedded CIDFontType2 does not define all glyphs referenced for rendering
 
-## PDF_A-2b/6.2 Graphics/6.2.11 Fonts/6.2.11.4 Embedding/6.2.11.4.2 Subset embedding
 [veraPDF test suite 6-2-11-4-2-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.4%20Embedding/6.2.11.4.2%20Subset%20embedding/veraPDF%20test%20suite%206-2-11-4-2-t01-fail-a.pdf): Embedded Type1 font contains a CharSet string that does not list the all character names of all glyphs present in the font program
 
 [veraPDF test suite 6-2-11-4-2-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.4%20Embedding/6.2.11.4.2%20Subset%20embedding/veraPDF%20test%20suite%206-2-11-4-2-t01-pass-a.pdf): Embedded Type1 font contains a CharSet string that lists all character names of all glyphs present in the font program
@@ -1650,7 +1560,6 @@
 
 [veraPDF test suite 6-2-11-4-2-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.4%20Embedding/6.2.11.4.2%20Subset%20embedding/veraPDF%20test%20suite%206-2-11-4-2-t02-pass-a.pdf): Embedded CID font contains a CIDSet stream that lists all character names of all glyphs present in the font program
 
-## PDF_A-2b/6.2 Graphics/6.2.11 Fonts/6.2.11.5 Font metrics
 [veraPDF test suite 6-2-11-5-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.5%20Font%20metrics/veraPDF%20test%20suite%206-2-11-5-t01-fail-a.pdf)
 [veraPDF test suite 6-2-11-5-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.5%20Font%20metrics/veraPDF%20test%20suite%206-2-11-5-t01-fail-b.pdf): Width information for glyphs used for rendering is incosistent in MMType1 font
 
@@ -1662,7 +1571,6 @@
 
 [veraPDF test suite 6-2-11-5-t01-fail-f.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.5%20Font%20metrics/veraPDF%20test%20suite%206-2-11-5-t01-fail-f.pdf): Width information for glyphs used for rendering is incosistent in CIDFontType2 font
 
-## PDF_A-2b/6.2 Graphics/6.2.11 Fonts/6.2.11.6 Character encodings
 [veraPDF test suite 6-2-11-6-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.6%20Character%20encodings/veraPDF%20test%20suite%206-2-11-6-t02-fail-a.pdf): The value of BaseEncoding key is not WinAnsiEncoding or MacRomanEncoding
 
 [veraPDF test suite 6-2-11-6-t02-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.6%20Character%20encodings/veraPDF%20test%20suite%206-2-11-6-t02-fail-b.pdf): BaseEncoding entry is not present in Encoding dictionary
@@ -1683,7 +1591,6 @@
 
 [veraPDF test suite 6-2-11-6-t03-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.6%20Character%20encodings/veraPDF%20test%20suite%206-2-11-6-t03-pass-a.pdf): Symbolic TrueType font does not contain an Encoding entry in the font dictionary
 
-## PDF_A-2b/6.2 Graphics/6.2.11 Fonts/6.2.11.8 Use of .notdef glyph
 [veraPDF test suite 6-2-11-8-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.8%20Use%20of%20.notdef%20glyph/veraPDF%20test%20suite%206-2-11-8-t01-fail-a.pdf)
 [veraPDF test suite 6-2-11-8-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.8%20Use%20of%20.notdef%20glyph/veraPDF%20test%20suite%206-2-11-8-t01-fail-b.pdf): The text showing operator contains a reference to the .notdef glyph in TrueType font
 
@@ -1691,7 +1598,6 @@
 
 [veraPDF test suite 6-2-11-8-t01-fail-d.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.11%20Fonts/6.2.11.8%20Use%20of%20.notdef%20glyph/veraPDF%20test%20suite%206-2-11-8-t01-fail-d.pdf): The text showing operator contains a reference to the .notdef glyph in CIDFontType2 font
 
-## PDF_A-2b/6.2 Graphics/6.2.2 Content streams
 [veraPDF test suite 6-2-2-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.2%20Content%20streams/veraPDF%20test%20suite%206-2-2-t01-fail-a.pdf): Content stream contains operators not defined in ISO 32000-1:2008
 
 [veraPDF test suite 6-2-2-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.2%20Content%20streams/veraPDF%20test%20suite%206-2-2-t01-fail-b.pdf): A named XObject is present in the page resources dictionary and is referenced from the associated content stream; this XObject contains unknow operators in the content stream
@@ -1716,7 +1622,6 @@
 
 [veraPDF test suite 6-2-2-t04-pass-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.2%20Content%20streams/veraPDF%20test%20suite%206-2-2-t04-pass-c.pdf): Named XObject present in a resources dictionary and is referenced from the associated content stream; this XObject doesn't have Resources dictionary
 
-## PDF_A-2b/6.2 Graphics/6.2.3 Output intent
 [veraPDF test suite 6-2-3-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.3%20Output%20intent/veraPDF%20test%20suite%206-2-3-t01-fail-a.pdf): The S key in the OutputIntent dictionary contains an incorrect value
 
 [veraPDF test suite 6-2-3-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.3%20Output%20intent/veraPDF%20test%20suite%206-2-3-t01-fail-b.pdf): The document contains an OutputIntent with an invalid ICC profile
@@ -1735,7 +1640,6 @@
 
 [veraPDF test suite 6-2-3-t03-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.3%20Output%20intent/veraPDF%20test%20suite%206-2-3-t03-fail-b.pdf): Embedded ICC profile contains incorrect value of the colorSpace field
 
-## PDF_A-2b/6.2 Graphics/6.2.4.2 ICCBased colour spaces
 [veraPDF test suite 6-2-4-2-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.4.2%20ICCBased%20colour%20spaces/veraPDF%20test%20suite%206-2-4-2-t01-pass-a.pdf): ICCBased colour spaces contain valid embedded ICC profile streams
 
 [veraPDF test suite 6-2-4-2-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.4.2%20ICCBased%20colour%20spaces/veraPDF%20test%20suite%206-2-4-2-t02-fail-a.pdf): ICCBased CMYK colour space is used for rendering; Overprint mode (OPM) is set to 1 in the ExtGState dictionary, overprinting for stroke is set to true
@@ -1750,7 +1654,6 @@
 
 [veraPDF test suite 6-2-4-2-t02-pass-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.4.2%20ICCBased%20colour%20spaces/veraPDF%20test%20suite%206-2-4-2-t02-pass-c.pdf): ICCBased CMYK colour space is used for stroke; Overprint mode (OPM) is set to 1 in ExtGState dictionary, overprinting for fill is set to true, overprinting for stoke is false
 
-## PDF_A-2b/6.2 Graphics/6.2.4.3 Uncalibrated -Device colour spaces
 [veraPDF test suite 6-2-4-3-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.4.3%20Uncalibrated%20-Device%20colour%20spaces/veraPDF%20test%20suite%206-2-4-3-t01-fail-a.pdf): DeviceRGB colour space is used for path drawing on the page; Document doesn't contain GTS_PDFA1 OutputIntent
 
 [veraPDF test suite 6-2-4-3-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.4.3%20Uncalibrated%20-Device%20colour%20spaces/veraPDF%20test%20suite%206-2-4-3-t01-fail-b.pdf): DeviceRGB colour space is used for path drawing on the page; PDF/A-1 OutputIntent uses a CMYK-based output ICC profile
@@ -1845,7 +1748,6 @@
 
 [veraPDF test suite 6-2-4-3-t03-pass-d.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.4.3%20Uncalibrated%20-Device%20colour%20spaces/veraPDF%20test%20suite%206-2-4-3-t03-pass-d.pdf): DeviceGray colour space is used for path drawing on the page; DefaultGray key is present and refers to a CalGray colour space
 
-## PDF_A-2b/6.2 Graphics/6.2.4.4 Separation and DeviceN colour spaces
 [veraPDF test suite 6-2-4-4-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.4.4%20Separation%20and%20DeviceN%20colour%20spaces/veraPDF%20test%20suite%206-2-4-4-t01-fail-a.pdf): DeviceN color space with DeviceCMYK alternate is used for rendering; Document doesn't contain GTS_PDFA1 OutputIntent
 
 [veraPDF test suite 6-2-4-4-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.4.4%20Separation%20and%20DeviceN%20colour%20spaces/veraPDF%20test%20suite%206-2-4-4-t01-fail-b.pdf): DeviceN color space with DeviceCMYK alternate is used in presence of RGB-based output ICC profile
@@ -1892,7 +1794,6 @@
 
 [veraPDF test suite 6-2-4-4-t03-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.4.4%20Separation%20and%20DeviceN%20colour%20spaces/veraPDF%20test%20suite%206-2-4-4-t03-pass-a.pdf): The Separation arrays with the same name use identical alternateSpace and tintTransform
 
-## PDF_A-2b/6.2 Graphics/6.2.4.5 Indexed and Pattern colour spaces
 [veraPDF test suite 6-2-4-5-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.4.5%20Indexed%20and%20Pattern%20colour%20spaces/veraPDF%20test%20suite%206-2-4-5-t01-fail-a.pdf): DeviceRGB is used as a base colour space in an Indexed colour space; Document doesn't contain GTS_PDFA1 OutputIntent
 
 [veraPDF test suite 6-2-4-5-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.4.5%20Indexed%20and%20Pattern%20colour%20spaces/veraPDF%20test%20suite%206-2-4-5-t01-fail-b.pdf): DeviceRGB is used as a base colour space in an Indexed colour space; Document contain CMYK-based output ICC profile
@@ -1903,7 +1804,6 @@
 
 [veraPDF test suite 6-2-4-5-t01-pass-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.4.5%20Indexed%20and%20Pattern%20colour%20spaces/veraPDF%20test%20suite%206-2-4-5-t01-pass-c.pdf): Lab is used as a base colour space in an Indexed color space; Document contain CMYK-based output ICC profile
 
-## PDF_A-2b/6.2 Graphics/6.2.5 Extended graphics state
 [veraPDF test suite 6-2-5-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.5%20Extended%20graphics%20state/veraPDF%20test%20suite%206-2-5-t01-fail-a.pdf): The ExtGState dictionary contains the TR key
 
 [veraPDF test suite 6-2-5-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.5%20Extended%20graphics%20state/veraPDF%20test%20suite%206-2-5-t01-fail-b.pdf): The ExtGState dictionary contains the HTP key
@@ -1924,15 +1824,12 @@
 
 [veraPDF test suite 6-2-5-t05-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.5%20Extended%20graphics%20state/veraPDF%20test%20suite%206-2-5-t05-pass-a.pdf): ExtGState dictionaries contain the RI keys with allowed values: RelativeColorimetric, AbsoluteColorimetric, Perceptual and Saturation
 
-## PDF_A-2b/6.2 Graphics/6.2.6 Rendering intents
 [veraPDF test suite 6-2-6-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.6%20Rendering%20intents/veraPDF%20test%20suite%206-2-6-t01-fail-a.pdf): Inline image contains Intent entry with "Custom" value
 
 [veraPDF test suite 6-2-6-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.6%20Rendering%20intents/veraPDF%20test%20suite%206-2-6-t01-pass-a.pdf): Content stream contains ri operators with RelativeColorimetric, AbsoluteColorimetric, Perceptual and Saturation values
 
 [veraPDF test suite 6-2-6-t01-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.6%20Rendering%20intents/veraPDF%20test%20suite%206-2-6-t01-pass-b.pdf): Inline images contain Intent entries with RelativeColorimetric, AbsoluteColorimetric, Perceptual and Saturation values
 
-## PDF_A-2b/6.2 Graphics/6.2.8 Images
-## PDF_A-2b/6.2 Graphics/6.2.8 Images/6.2.8.1 General
 [veraPDF test suite 6-2-8-1-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.8%20Images/6.2.8.1%20General/veraPDF%20test%20suite%206-2-8-1-t01-fail-a.pdf): An Image dictionary contains the Alternates key
 
 [veraPDF test suite 6-2-8-1-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.8%20Images/6.2.8.1%20General/veraPDF%20test%20suite%206-2-8-1-t01-fail-b.pdf): An Image dictionary contains the OPI key
@@ -1949,22 +1846,16 @@
 
 [veraPDF test suite 6-2-8-1-t03-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.8%20Images/6.2.8.1%20General/veraPDF%20test%20suite%206-2-8-1-t03-pass-a.pdf): An Image dictionary contains the Intent key with allowed values
 
-## PDF_A-2b/6.2 Graphics/6.2.9 XObjects
-## PDF_A-2b/6.2 Graphics/6.2.9 XObjects/6.2.9.1 Form XObjects
 [veraPDF test suite 6-2-9-1-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.9%20XObjects/6.2.9.1%20Form%20XObjects/veraPDF%20test%20suite%206-2-9-1-t01-fail-a.pdf): Document contains a form XObject dictionary with the OPI key
 
 [veraPDF test suite 6-2-9-1-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.9%20XObjects/6.2.9.1%20Form%20XObjects/veraPDF%20test%20suite%206-2-9-1-t01-fail-b.pdf): Document contains a form XObject with Subtype2 key, which has value PS
 
 [veraPDF test suite 6-2-9-1-t01-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.9%20XObjects/6.2.9.1%20Form%20XObjects/veraPDF%20test%20suite%206-2-9-1-t01-fail-c.pdf): Document contains a form XObject dictionary with PS key
 
-## PDF_A-2b/6.2 Graphics/6.2.9 XObjects/6.2.9.2 Reference XObjects
 [veraPDF test suite 6-2-9-2-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.9%20XObjects/6.2.9.2%20Reference%20XObjects/veraPDF%20test%20suite%206-2-9-2-t01-fail-a.pdf): Document contains a reference XObject
 
-## PDF_A-2b/6.2 Graphics/6.2.9 XObjects/6.2.9.3 PostScript XObjects
 [veraPDF test suite 6-2-9-3-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.2%20Graphics/6.2.9%20XObjects/6.2.9.3%20PostScript%20XObjects/veraPDF%20test%20suite%206-2-9-3-t01-fail-a.pdf): Document contains a PostScript XObject
 
-## PDF_A-2b/6.3 Annotations
-## PDF_A-2b/6.3 Annotations/6.3.1 Annotation types
 [veraPDF test suite 6-3-1-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.3%20Annotations/6.3.1%20Annotation%20types/veraPDF%20test%20suite%206-3-1-t01-fail-a.pdf): Annotation of non-standard type is used in the PDF document
 
 [veraPDF test suite 6-3-1-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.3%20Annotations/6.3.1%20Annotation%20types/veraPDF%20test%20suite%206-3-1-t01-fail-b.pdf): Prohibited annotation type '3D' is used in the PDF document
@@ -1975,7 +1866,6 @@
 
 [veraPDF test suite 6-3-1-t01-fail-e.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.3%20Annotations/6.3.1%20Annotation%20types/veraPDF%20test%20suite%206-3-1-t01-fail-e.pdf): Prohibited annotation type 'Movie' is used in the PDF document
 
-## PDF_A-2b/6.3 Annotations/6.3.2 Annotation dictionaries
 [veraPDF test suite 6-3-2-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.3%20Annotations/6.3.2%20Annotation%20dictionaries/veraPDF%20test%20suite%206-3-2-t01-fail-a.pdf): The F key is missing in a Text annotation dictionary
 
 [veraPDF test suite 6-3-2-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.3%20Annotations/6.3.2%20Annotation%20dictionaries/veraPDF%20test%20suite%206-3-2-t01-fail-b.pdf): The F key is missing in a Link annotation dictionary
@@ -2030,7 +1920,6 @@
 
 [veraPDF test suite 6-3-2-t01-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.3%20Annotations/6.3.2%20Annotation%20dictionaries/veraPDF%20test%20suite%206-3-2-t01-pass-b.pdf): The F key is missing in a Popup annotation dictionary
 
-## PDF_A-2b/6.3 Annotations/6.3.3 Annotation appearances
 [veraPDF test suite 6-3-3-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.3%20Annotations/6.3.3%20Annotation%20appearances/veraPDF%20test%20suite%206-3-3-t01-fail-a.pdf): The Text annotation has no appearance dictionary
 
 [veraPDF test suite 6-3-3-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.3%20Annotations/6.3.3%20Annotation%20appearances/veraPDF%20test%20suite%206-3-3-t01-fail-b.pdf): The Redact annotation has no appearance dictionary
@@ -2093,8 +1982,6 @@
 
 [veraPDF test suite 6-3-3-t02-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.3%20Annotations/6.3.3%20Annotation%20appearances/veraPDF%20test%20suite%206-3-3-t02-pass-b.pdf): Widget annotation has FT key with a value of Tx, the value of the N key is an appearance stream
 
-## PDF_A-2b/6.4 Interactive forms
-## PDF_A-2b/6.4 Interactive forms/6.4.1 General
 [veraPDF test suite 6-4-1-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.4%20Interactive%20forms/6.4.1%20General/veraPDF%20test%20suite%206-4-1-t01-fail-a.pdf): A Widget annotation dictionary contain the A key
 
 [veraPDF test suite 6-4-1-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.4%20Interactive%20forms/6.4.1%20General/veraPDF%20test%20suite%206-4-1-t01-fail-b.pdf): A Widget annotation dictionary contain the AA key
@@ -2103,13 +1990,10 @@
 
 [veraPDF test suite 6-4-1-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.4%20Interactive%20forms/6.4.1%20General/veraPDF%20test%20suite%206-4-1-t02-pass-a.pdf): The NeedAppearances flag is present in the interactive form dictionary with value false
 
-## PDF_A-2b/6.4 Interactive forms/6.4.2 XFA forms
 [veraPDF test suite 6-4-2-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.4%20Interactive%20forms/6.4.2%20XFA%20forms/veraPDF%20test%20suite%206-4-2-t01-fail-a.pdf): The document's interactive form dictionary contains the XFA key
 
 [veraPDF test suite 6-4-2-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.4%20Interactive%20forms/6.4.2%20XFA%20forms/veraPDF%20test%20suite%206-4-2-t01-fail-b.pdf): The document Catalog contains the NeedsRendering key
 
-## PDF_A-2b/6.5 Action
-## PDF_A-2b/6.5 Action/6.5.1 General
 [veraPDF test suite 6-5-1-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.5%20Action/6.5.1%20General/veraPDF%20test%20suite%206-5-1-t01-fail-a.pdf): A Launch action is used in the document
 
 [veraPDF test suite 6-5-1-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.5%20Action/6.5.1%20General/veraPDF%20test%20suite%206-5-1-t01-fail-b.pdf): A Sound action is used in the document
@@ -2140,24 +2024,18 @@
 
 [veraPDF test suite 6-5-1-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.5%20Action/6.5.1%20General/veraPDF%20test%20suite%206-5-1-t02-pass-a.pdf): Bookmarks contain permitted Named actions
 
-## PDF_A-2b/6.5 Action/6.5.2 Trigger events
 [veraPDF test suite 6-5-2-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.5%20Action/6.5.2%20Trigger%20events/veraPDF%20test%20suite%206-5-2-t01-fail-a.pdf): A Widget annotation dictionary contains the AA entry
 
 [veraPDF test suite 6-5-2-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.5%20Action/6.5.2%20Trigger%20events/veraPDF%20test%20suite%206-5-2-t01-fail-b.pdf): The document's Catalog contains the AA entry
 
 [veraPDF test suite 6-5-2-t01-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.5%20Action/6.5.2%20Trigger%20events/veraPDF%20test%20suite%206-5-2-t01-fail-c.pdf): A Page dictionary contains the AA entry
 
-## PDF_A-2b/6.6 Metadata
-## PDF_A-2b/6.6 Metadata/6.6.2 Metadata streams
-## PDF_A-2b/6.6 Metadata/6.6.2 Metadata streams/6.6.2.1 General
 [veraPDF test suite 6-6-2-1-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.6%20Metadata/6.6.2%20Metadata%20streams/6.6.2.1%20General/veraPDF%20test%20suite%206-6-2-1-t01-fail-a.pdf): The Metadata key is missing in the Catalog dictionary
 
 [veraPDF test suite 6-6-2-1-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.6%20Metadata/6.6.2%20Metadata%20streams/6.6.2.1%20General/veraPDF%20test%20suite%206-6-2-1-t01-fail-b.pdf): The bytes attribute is used in the header of an XMP packet
 
 [veraPDF test suite 6-6-2-1-t01-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.6%20Metadata/6.6.2%20Metadata%20streams/6.6.2.1%20General/veraPDF%20test%20suite%206-6-2-1-t01-fail-c.pdf): The encoding attribute is used in the header of an XMP packet
 
-## PDF_A-2b/6.6 Metadata/6.6.2 Metadata streams/6.6.2.3 Schemas
-## PDF_A-2b/6.6 Metadata/6.6.2 Metadata streams/6.6.2.3 Schemas/6.6.2.3.1 General
 [veraPDF test suite 6-6-2-3-1-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.6%20Metadata/6.6.2%20Metadata%20streams/6.6.2.3%20Schemas/6.6.2.3.1%20General/veraPDF%20test%20suite%206-6-2-3-1-t01-fail-a.pdf): The property "projectRef", which is permitted in XMP Dynamic Media Schema in XMP 2005, is not used in accordance with definition
 
 [veraPDF test suite 6-6-2-3-1-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.6%20Metadata/6.6.2%20Metadata%20streams/6.6.2.3%20Schemas/6.6.2.3.1%20General/veraPDF%20test%20suite%206-6-2-3-1-t01-fail-b.pdf): The property "videoFrameRate", which is permitted in XMP Dynamic Media Schema in XMP 2005, is not used in accordance with definition
@@ -3256,12 +3134,10 @@
 
 [veraPDF test suite 6-6-2-3-1-t19-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.6%20Metadata/6.6.2%20Metadata%20streams/6.6.2.3%20Schemas/6.6.2.3.1%20General/veraPDF%20test%20suite%206-6-2-3-1-t19-pass-b.pdf): The property "SerialNumber" is permitted in EXIF Schema for Additional EXIF Properties in XMP 2005
 
-## PDF_A-2b/6.6 Metadata/6.6.2 Metadata streams/6.6.2.3 Schemas/6.6.2.3.2 Extension schemas
 [veraPDF test suite 6-6-2-3-2-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.6%20Metadata/6.6.2%20Metadata%20streams/6.6.2.3%20Schemas/6.6.2.3.2%20Extension%20schemas/veraPDF%20test%20suite%206-6-2-3-2-t01-fail-a.pdf): A custom property is used in the Catalog metadata without definition
 
 [veraPDF test suite 6-6-2-3-2-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.6%20Metadata/6.6.2%20Metadata%20streams/6.6.2.3%20Schemas/6.6.2.3.2%20Extension%20schemas/veraPDF%20test%20suite%206-6-2-3-2-t01-pass-a.pdf): The Catalog metadata defines custom property, which is used in the same metadata
 
-## PDF_A-2b/6.6 Metadata/6.6.2 Metadata streams/6.6.2.3 Schemas/6.6.2.3.3 Extension schema container schemas
 [veraPDF test suite 6-6-2-3-3-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.6%20Metadata/6.6.2%20Metadata%20streams/6.6.2.3%20Schemas/6.6.2.3.3%20Extension%20schema%20container%20schemas/veraPDF%20test%20suite%206-6-2-3-3-t01-fail-a.pdf): The pdfaSchema:namespaceURI entry is missing in PDF/A Extension Schema Container Schema
 
 [veraPDF test suite 6-6-2-3-3-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.6%20Metadata/6.6.2%20Metadata%20streams/6.6.2.3%20Schemas/6.6.2.3.3%20Extension%20schema%20container%20schemas/veraPDF%20test%20suite%206-6-2-3-3-t01-fail-b.pdf): The pdfaSchema:prefix entry is missing in PDF/A Extension Schema Container Schema
@@ -3304,7 +3180,6 @@
 
 [veraPDF test suite 6-6-2-3-3-t04-fail-d.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.6%20Metadata/6.6.2%20Metadata%20streams/6.6.2.3%20Schemas/6.6.2.3.3%20Extension%20schema%20container%20schemas/veraPDF%20test%20suite%206-6-2-3-3-t04-fail-d.pdf): A PDF/A Field Schema namespace prefix is not "pdfaField"
 
-## PDF_A-2b/6.6 Metadata/6.6.4 Version and conformance level identification
 [veraPDF test suite 6-6-4-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.6%20Metadata/6.6.4%20Version%20and%20conformance%20level%20identification/veraPDF%20test%20suite%206-6-4-t01-fail-a.pdf): Wrong namespace is used for PDF/A Identification Schema
 
 [veraPDF test suite 6-6-4-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.6%20Metadata/6.6.4%20Version%20and%20conformance%20level%20identification/veraPDF%20test%20suite%206-6-4-t01-fail-b.pdf): Wrong prefix is used for a PDF/A Identification Schema
@@ -3321,7 +3196,6 @@
 
 [veraPDF test suite 6-6-4-t01-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.6%20Metadata/6.6.4%20Version%20and%20conformance%20level%20identification/veraPDF%20test%20suite%206-6-4-t01-pass-b.pdf): The "amd" property is used in PDF/A Identification Schema
 
-## PDF_A-2b/6.6 Metadata/6.6.6 File provenance information
 [veraPDF test suite 6-6-6-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.6%20Metadata/6.6.6%20File%20provenance%20information/veraPDF%20test%20suite%206-6-6-t01-pass-a.pdf): The xmpMM:History property is used in the Catalog metadata; All required fields are specified
 
 [veraPDF test suite 6-6-6-t01-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.6%20Metadata/6.6.6%20File%20provenance%20information/veraPDF%20test%20suite%206-6-6-t01-pass-b.pdf): The xmpMM:History property is used in the Catalog metadata; the 'action' field is not specified
@@ -3330,14 +3204,8 @@
 
 [veraPDF test suite 6-6-6-t01-pass-d.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.6%20Metadata/6.6.6%20File%20provenance%20information/veraPDF%20test%20suite%206-6-6-t01-pass-d.pdf): The xmpMM:History property is used in the Catalog metadata; the 'when' field is not specified
 
-## PDF_A-2b/6.9 Optional content
 [veraPDF test suite 6-9-t03-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2b/6.9%20Optional%20content/veraPDF%20test%20suite%206-9-t03-pass-a.pdf): Optional content configuration dictionary specifies Order that lists every OCG in the file
 
-## PDF_A-2u
-## PDF_A-2u/6.2 Graphics
-## PDF_A-2u/6.2 Graphics/6.2.11 Fonts
-## PDF_A-2u/6.2 Graphics/6.2.11 Fonts/6.2.11.7 Unicode character maps
-## PDF_A-2u/6.2 Graphics/6.2.11 Fonts/6.2.11.7 Unicode character maps/6.2.11.7.2 Level A and Level U conformance
 [veraPDF test suite 6-2-11-7-2-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2u/6.2%20Graphics/6.2.11%20Fonts/6.2.11.7%20Unicode%20character%20maps/6.2.11.7.2%20Level%20A%20and%20Level%20U%20conformance/veraPDF%20test%20suite%206-2-11-7-2-t01-fail-a.pdf): Type 1 font where not all glyph names of the glyphs referenced are contained in the Adobe Glyph List does not include a ToUnicode entry
 
 [veraPDF test suite 6-2-11-7-2-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2u/6.2%20Graphics/6.2.11%20Fonts/6.2.11.7%20Unicode%20character%20maps/6.2.11.7.2%20Level%20A%20and%20Level%20U%20conformance/veraPDF%20test%20suite%206-2-11-7-2-t01-fail-b.pdf): Type 1 font where not all glyph names of the glyphs referenced are contained in the Symbol set does not include a ToUnicode entry
@@ -3380,12 +3248,8 @@
 
 [veraPDF test suite 6-2-11-7-2-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2u/6.2%20Graphics/6.2.11%20Fonts/6.2.11.7%20Unicode%20character%20maps/6.2.11.7.2%20Level%20A%20and%20Level%20U%20conformance/veraPDF%20test%20suite%206-2-11-7-2-t02-pass-a.pdf): Unicode values <0000>, <fffe>, <feff> are not present in ToUnicode CMap
 
-## PDF_A-2u/6.6 Metadata
-## PDF_A-2u/6.6 Metadata/6.6.4 Version and conformance level identification
 [veraPDF test suite 6-6-4-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-2u/6.6%20Metadata/6.6.4%20Version%20and%20conformance%20level%20identification/veraPDF%20test%20suite%206-6-4-t01-fail-a.pdf): "conformance" property value is incorrect in the PDF/A identification schema
 
-## PDF_A-3b
-## PDF_A-3b/6.8 Embedded files
 [veraPDF test suite 6-8-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-3b/6.8%20Embedded%20files/veraPDF%20test%20suite%206-8-t01-fail-a.pdf): The document contains an embedded file. The AFRelationship key is missing in a file specification dictionary
 
 [veraPDF test suite 6-8-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-3b/6.8%20Embedded%20files/veraPDF%20test%20suite%206-8-t02-fail-a.pdf): The PDF document contains embedded file. The AFRelationship key has value Source in a file specification dictionary. AF key is not defined
@@ -3410,14 +3274,10 @@
 
 [veraPDF test suite 6-8-t02-pass-g.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-3b/6.8%20Embedded%20files/veraPDF%20test%20suite%206-8-t02-pass-g.pdf): The PDF document contain embedded file. The AFRelationship key has value Undefined in a file specification dictionary. AF key is defined in the annotation dictionary
 
-## PDF_A-4
-## PDF_A-4/6.1 File structure
-## PDF_A-4/6.1 File structure/6.1.11 Permissions
 [veraPDF test suite 6-1-11-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.1%20File%20structure/6.1.11%20Permissions/veraPDF%20test%20suite%206-1-11-t01-fail-a.pdf): The permissions dictionary contains keys other than UR3 and DocMDP
 
 [veraPDF test suite 6-1-11-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.1%20File%20structure/6.1.11%20Permissions/veraPDF%20test%20suite%206-1-11-t01-pass-a.pdf): The key DocMDP is present in a permission dictionary
 
-## PDF_A-4/6.1 File structure/6.1.12 Document catalog dictionary
 [veraPDF test suite 6-1-12-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.1%20File%20structure/6.1.12%20Document%20catalog%20dictionary/veraPDF%20test%20suite%206-1-12-t01-fail-a.pdf): The first character in the value of Version key is not 2
 
 [veraPDF test suite 6-1-12-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.1%20File%20structure/6.1.12%20Document%20catalog%20dictionary/veraPDF%20test%20suite%206-1-12-t01-fail-b.pdf): The second character in the value of Version key is not PERIOD (decimal point)
@@ -3430,7 +3290,6 @@
 
 [veraPDF test suite 6-1-12-t01-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.1%20File%20structure/6.1.12%20Document%20catalog%20dictionary/veraPDF%20test%20suite%206-1-12-t01-pass-b.pdf): File is valid PDF/A-4 document: The Version key in the document catalog dictionary has correct hex value (#32#2E#30)
 
-## PDF_A-4/6.1 File structure/6.1.2 File header
 [veraPDF test suite 6-1-2-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.1%20File%20structure/6.1.2%20File%20header/veraPDF%20test%20suite%206-1-2-t01-fail-a.pdf): Invalid file header: %PDF-1.7
 
 [veraPDF test suite 6-1-2-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.1%20File%20structure/6.1.2%20File%20header/veraPDF%20test%20suite%206-1-2-t01-fail-b.pdf): The file header does not begin at zero offset
@@ -3451,7 +3310,6 @@
 
 [veraPDF test suite 6-1-2-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.1%20File%20structure/6.1.2%20File%20header/veraPDF%20test%20suite%206-1-2-t02-pass-a.pdf): The file is a valid PDF/A-4 document: The comment following the file header contains ANSI characters after the first four binary bytes
 
-## PDF_A-4/6.1 File structure/6.1.3 File trailer
 [veraPDF test suite 6-1-3-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.1%20File%20structure/6.1.3%20File%20trailer/veraPDF%20test%20suite%206-1-3-t01-fail-a.pdf): The file trailer dictionary not contain the ID keyword
 
 [veraPDF test suite 6-1-3-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.1%20File%20structure/6.1.3%20File%20trailer/veraPDF%20test%20suite%206-1-3-t01-fail-b.pdf): The file trailer dictionary contains the ID keyword whose value is invalid File Identifiers
@@ -3470,7 +3328,6 @@
 
 [veraPDF test suite 6-1-3-t05-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.1%20File%20structure/6.1.3%20File%20trailer/veraPDF%20test%20suite%206-1-3-t05-fail-a.pdf): The entries other than ModDate exist in the Info dictionary
 
-## PDF_A-4/6.1 File structure/6.1.4 Cross reference table
 [veraPDF test suite 6-1-4-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.1%20File%20structure/6.1.4%20Cross%20reference%20table/veraPDF%20test%20suite%206-1-4-t01-fail-a.pdf): The xref keyword and the cross reference subsection header are separated by the SPACE and the EOL marker
 
 [veraPDF test suite 6-1-4-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.1%20File%20structure/6.1.4%20Cross%20reference%20table/veraPDF%20test%20suite%206-1-4-t01-fail-b.pdf): The xref keyword and the cross reference subsection header are separated by two LF characters
@@ -3479,14 +3336,11 @@
 
 [veraPDF test suite 6-1-4-t02-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.1%20File%20structure/6.1.4%20Cross%20reference%20table/veraPDF%20test%20suite%206-1-4-t02-pass-b.pdf): File is a valid PDF/A-4 document: Object, whose offset is not referenced in the cross reference table, contains invalid hexadecimal string. 
 
-## PDF_A-4/6.1 File structure/6.1.5 String objects
 [veraPDF test suite 6-1-5-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.1%20File%20structure/6.1.5%20String%20objects/veraPDF%20test%20suite%206-1-5-t01-fail-a.pdf): A string object in hexadecimal format contains odd number of non-white-space characters
 
 [veraPDF test suite 6-1-5-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.1%20File%20structure/6.1.5%20String%20objects/veraPDF%20test%20suite%206-1-5-t02-fail-a.pdf): A string object in hexadecimal format contains non-white-space symbols outside the range 0 to 9, A to F or a to f
 
 [veraPDF test suite 6-1-5-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.1%20File%20structure/6.1.5%20String%20objects/veraPDF%20test%20suite%206-1-5-t02-pass-a.pdf)
-## PDF_A-4/6.1 File structure/6.1.6 Stream objects
-## PDF_A-4/6.1 File structure/6.1.6 Stream objects/6.1.6.1 General
 [veraPDF test suite 6-1-6-1-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.1%20File%20structure/6.1.6%20Stream%20objects/6.1.6.1%20General/veraPDF%20test%20suite%206-1-6-1-t01-fail-a.pdf): The value of the Length key does not match the number of bytes in the stream
 
 [veraPDF test suite 6-1-6-1-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.1%20File%20structure/6.1.6%20Stream%20objects/6.1.6.1%20General/veraPDF%20test%20suite%206-1-6-1-t02-fail-a.pdf): A stream dictionary contains the F key
@@ -3495,12 +3349,10 @@
 
 [veraPDF test suite 6-1-6-1-t02-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.1%20File%20structure/6.1.6%20Stream%20objects/6.1.6.1%20General/veraPDF%20test%20suite%206-1-6-1-t02-fail-c.pdf): A stream dictionary contains the F, FFilter, FDecodeParms keys
 
-## PDF_A-4/6.1 File structure/6.1.6 Stream objects/6.1.6.2 Filters
 [veraPDF test suite 6-1-6-2-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.1%20File%20structure/6.1.6%20Stream%20objects/6.1.6.2%20Filters/veraPDF%20test%20suite%206-1-6-2-t01-fail-a.pdf): LZWDecode filter is used for content stream
 
 [veraPDF test suite 6-1-6-2-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.1%20File%20structure/6.1.6%20Stream%20objects/6.1.6.2%20Filters/veraPDF%20test%20suite%206-1-6-2-t01-fail-b.pdf): Non-standard stream filter is used
 
-## PDF_A-4/6.1 File structure/6.1.7 Name objects
 [veraPDF test suite 6-1-7-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.1%20File%20structure/6.1.7%20Name%20objects/veraPDF%20test%20suite%206-1-7-t01-fail-a.pdf): The colorant name in a DeviceN colour space is not a valid UTF-8 string
 
 [veraPDF test suite 6-1-7-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.1%20File%20structure/6.1.7%20Name%20objects/veraPDF%20test%20suite%206-1-7-t01-fail-b.pdf): The colorant name in a Separation colour space is not a valid UTF-8 string
@@ -3511,7 +3363,6 @@
 
 [veraPDF test suite 6-1-7-t01-fail-e.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.1%20File%20structure/6.1.7%20Name%20objects/veraPDF%20test%20suite%206-1-7-t01-fail-e.pdf): The structure type name in RoleMap is not valid UTF-8 string
 
-## PDF_A-4/6.1 File structure/6.1.8 Indirect objects
 [veraPDF test suite 6-1-8-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.1%20File%20structure/6.1.8%20Indirect%20objects/veraPDF%20test%20suite%206-1-8-t01-fail-a.pdf): The object number and generation number are not separated by a single white-space character
 
 [veraPDF test suite 6-1-8-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.1%20File%20structure/6.1.8%20Indirect%20objects/veraPDF%20test%20suite%206-1-8-t01-fail-b.pdf): The generation number and obj keyword are not separated by a single white-space character
@@ -3526,7 +3377,6 @@
 
 [veraPDF test suite 6-1-8-t01-fail-g.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.1%20File%20structure/6.1.8%20Indirect%20objects/veraPDF%20test%20suite%206-1-8-t01-fail-g.pdf): The endobj keyword is not followed by an EOL marker
 
-## PDF_A-4/6.1 File structure/6.1.9 Inline image dictionaries
 [veraPDF test suite 6-1-9-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.1%20File%20structure/6.1.9%20Inline%20image%20dictionaries/veraPDF%20test%20suite%206-1-9-t01-fail-a.pdf): LZW compression is used in Inline Image; the F entry has value LZW in the Inline Image dictionary
 
 [veraPDF test suite 6-1-9-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.1%20File%20structure/6.1.9%20Inline%20image%20dictionaries/veraPDF%20test%20suite%206-1-9-t01-fail-b.pdf): LZW compression is used in Inline Image; the F entry has value LZWDecode in the Inline Image dictionary
@@ -3535,7 +3385,6 @@
 
 [veraPDF test suite 6-1-9-t01-fail-d.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.1%20File%20structure/6.1.9%20Inline%20image%20dictionaries/veraPDF%20test%20suite%206-1-9-t01-fail-d.pdf): The value of the F key in the Inline Image dictionary is an array containing LZW
 
-## PDF_A-4/6.10 Optional content
 [veraPDF test suite 6-10-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.10%20Optional%20content/veraPDF%20test%20suite%206-10-t01-fail-a.pdf): Optional content configuration dictionary contains the Name key with empty value
 
 [veraPDF test suite 6-10-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.10%20Optional%20content/veraPDF%20test%20suite%206-10-t01-fail-b.pdf): Optional content configuration dictionary that forms the value of the D key does not contain the Name key
@@ -3550,18 +3399,12 @@
 
 [veraPDF test suite 6-10-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.10%20Optional%20content/veraPDF%20test%20suite%206-10-t02-pass-a.pdf): Optional content configuration dictionary contains the Order key which value references to all OCGs in the file
 
-## PDF_A-4/6.11 Use of alternate presentations and transitions
 [veraPDF test suite 6-11-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.11%20Use%20of%20alternate%20presentations%20and%20transitions/veraPDF%20test%20suite%206-11-t01-fail-a.pdf): The document's name dictionary contains AlternatePresentations entry
 
 [veraPDF test suite 6-11-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.11%20Use%20of%20alternate%20presentations%20and%20transitions/veraPDF%20test%20suite%206-11-t02-fail-a.pdf): The Page dictionary contains PresSteps entry
 
-## PDF_A-4/6.12 Document requirements
 [veraPDF test suite 6-12-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.12%20Document%20requirements/veraPDF%20test%20suite%206-12-t01-fail-a.pdf): The document catalog contains the Requirements key
 
-## PDF_A-4/6.2 Graphics
-## PDF_A-4/6.2 Graphics/6.2.10 Fonts
-## PDF_A-4/6.2 Graphics/6.2.10 Fonts/6.2.10.3 Composite fonts
-## PDF_A-4/6.2 Graphics/6.2.10 Fonts/6.2.10.3 Composite fonts/6.2.10.3.1 General
 [veraPDF test suite 6-2-10-3-1-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.3%20Composite%20fonts/6.2.10.3.1%20General/veraPDF%20test%20suite%206-2-10-3-1-t01-fail-a.pdf): Registry values in CIDSystemInfo dictionaries of the CIDFont and CMap are not the same
 
 [veraPDF test suite 6-2-10-3-1-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.3%20Composite%20fonts/6.2.10.3.1%20General/veraPDF%20test%20suite%206-2-10-3-1-t01-fail-b.pdf): Ordering values in CIDSystemInfo dictionaries of the CIDFont and CMap are not the same
@@ -3574,7 +3417,6 @@
 
 [veraPDF test suite 6-2-10-3-1-t01-pass-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.3%20Composite%20fonts/6.2.10.3.1%20General/veraPDF%20test%20suite%206-2-10-3-1-t01-pass-c.pdf): The Encoding key in the Type 0 font dictionary has a value of Identity-V
 
-## PDF_A-4/6.2 Graphics/6.2.10 Fonts/6.2.10.3 Composite fonts/6.2.10.3.2 CIDFonts
 [veraPDF test suite 6-2-10-3-2-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.3%20Composite%20fonts/6.2.10.3.2%20CIDFonts/veraPDF%20test%20suite%206-2-10-3-2-t01-fail-a.pdf): The CIDFont dictionary does not contain a CIDToGIDMap entry
 
 [veraPDF test suite 6-2-10-3-2-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.3%20Composite%20fonts/6.2.10.3.2%20CIDFonts/veraPDF%20test%20suite%206-2-10-3-2-t01-fail-b.pdf): The CIDFont dictionary contains a CIDToGIDMap entry but its value is not Identity
@@ -3585,7 +3427,6 @@
 
 [veraPDF test suite 6-2-10-3-2-t01-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.3%20Composite%20fonts/6.2.10.3.2%20CIDFonts/veraPDF%20test%20suite%206-2-10-3-2-t01-pass-b.pdf): The CIDFont dictionary contains a CIDToGIDMap entry that is a stream mapping from CIDs to glyph indices
 
-## PDF_A-4/6.2 Graphics/6.2.10 Fonts/6.2.10.3 Composite fonts/6.2.10.3.3 CMaps
 [veraPDF test suite 6-2-10-3-3-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.3%20Composite%20fonts/6.2.10.3.3%20CMaps/veraPDF%20test%20suite%206-2-10-3-3-t01-fail-a.pdf): The CMap is not embedded in the file and not listed in ISO 32000-2:2020, 9.7.5.2 Table 116
 
 [veraPDF test suite 6-2-10-3-3-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.3%20Composite%20fonts/6.2.10.3.3%20CMaps/veraPDF%20test%20suite%206-2-10-3-3-t02-fail-a.pdf): The integer value of the WMode entry in the CMap dictionary (1) is not identical to the WMode value in the embedded CMap stream (0)
@@ -3596,8 +3437,6 @@
 
 [veraPDF test suite 6-2-10-3-3-t03-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.3%20Composite%20fonts/6.2.10.3.3%20CMaps/veraPDF%20test%20suite%206-2-10-3-3-t03-pass-a.pdf): The CMap references other CMap which is listed in ISO 32000-2:2020, 9.7.5.2 Table 116
 
-## PDF_A-4/6.2 Graphics/6.2.10 Fonts/6.2.10.4 Embedding
-## PDF_A-4/6.2 Graphics/6.2.10 Fonts/6.2.10.4 Embedding/6.2.10.4.1 General
 [veraPDF test suite 6-2-10-4-1-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.4%20Embedding/6.2.10.4.1%20General/veraPDF%20test%20suite%206-2-10-4-1-t01-fail-a.pdf): Type1 font that is used for rendering is not embedded
 
 [veraPDF test suite 6-2-10-4-1-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.4%20Embedding/6.2.10.4.1%20General/veraPDF%20test%20suite%206-2-10-4-1-t01-fail-b.pdf): MMType1 font that is used for rendering is not embedded
@@ -3620,7 +3459,6 @@
 
 [veraPDF test suite 6-2-10-4-1-t02-fail-e.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.4%20Embedding/6.2.10.4.1%20General/veraPDF%20test%20suite%206-2-10-4-1-t02-fail-e.pdf): Embedded CIDFontType2 does not define all glyphs referenced for rendering
 
-## PDF_A-4/6.2 Graphics/6.2.10 Fonts/6.2.10.5 Font metrics
 [veraPDF test suite 6-2-10-5-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.5%20Font%20metrics/veraPDF%20test%20suite%206-2-10-5-t01-fail-a.pdf)
 [veraPDF test suite 6-2-10-5-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.5%20Font%20metrics/veraPDF%20test%20suite%206-2-10-5-t01-fail-b.pdf): Width information for glyphs used for rendering is incosistent in MMType1 font
 
@@ -3640,7 +3478,6 @@
 
 [veraPDF test suite 6-2-10-5-t01-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.5%20Font%20metrics/veraPDF%20test%20suite%206-2-10-5-t01-pass-b.pdf): A Type 3 font is used for rendering; the w operand of the d1 operator of CharProcs is consistent with the corresponding width in the font's Widths array
 
-## PDF_A-4/6.2 Graphics/6.2.10 Fonts/6.2.10.6 Character encodings
 [veraPDF test suite 6-2-10-6-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.6%20Character%20encodings/veraPDF%20test%20suite%206-2-10-6-t02-fail-a.pdf): The value of BaseEncoding key is not WinAnsiEncoding or MacRomanEncoding
 
 [veraPDF test suite 6-2-10-6-t02-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.6%20Character%20encodings/veraPDF%20test%20suite%206-2-10-6-t02-fail-b.pdf): BaseEncoding entry is not present in Encoding dictionary
@@ -3659,7 +3496,6 @@
 
 [veraPDF test suite 6-2-10-6-t03-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.6%20Character%20encodings/veraPDF%20test%20suite%206-2-10-6-t03-pass-a.pdf): Symbolic TrueType font does not contain an Encoding entry in the font dictionary; the cmap subtable in the embedded font program contains the Mac Roman (1,0 - Platform ID=1, Encoding ID=0) encoding
 
-## PDF_A-4/6.2 Graphics/6.2.10 Fonts/6.2.10.7 Unicode character maps
 [veraPDF test suite 6-2-10-7-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.7%20Unicode%20character%20maps/veraPDF%20test%20suite%206-2-10-7-t01-fail-a.pdf): ToUnicode CMap is present; the Unicode value is <0000>
 
 [veraPDF test suite 6-2-10-7-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.7%20Unicode%20character%20maps/veraPDF%20test%20suite%206-2-10-7-t01-fail-b.pdf): ToUnicode CMap is present; the Unicode value is <fffe>
@@ -3668,7 +3504,6 @@
 
 [veraPDF test suite 6-2-10-7-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.7%20Unicode%20character%20maps/veraPDF%20test%20suite%206-2-10-7-t01-pass-a.pdf): Unicode values <0000>, <fffe>, <feff> are not present in ToUnicode CMap
 
-## PDF_A-4/6.2 Graphics/6.2.10 Fonts/6.2.10.8 Use of ActualText
 [veraPDF test suite 6-2-10-8-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.8%20Use%20of%20ActualText/veraPDF%20test%20suite%206-2-10-8-t01-fail-a.pdf): The ActualText entry in structure element dictionary contains PUA value
 
 [veraPDF test suite 6-2-10-8-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.8%20Use%20of%20ActualText/veraPDF%20test%20suite%206-2-10-8-t01-fail-b.pdf): The ActualText entry in a property list of marked-content sequence contains PUA values
@@ -3677,7 +3512,6 @@
 
 [veraPDF test suite 6-2-10-8-t01-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.8%20Use%20of%20ActualText/veraPDF%20test%20suite%206-2-10-8-t01-pass-b.pdf): The ActualText entry in a property list of marked-content sequence does not contain PUA values
 
-## PDF_A-4/6.2 Graphics/6.2.10 Fonts/6.2.10.9 Use of .notdef glyph
 [veraPDF test suite 6-2-10-9-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.9%20Use%20of%20.notdef%20glyph/veraPDF%20test%20suite%206-2-10-9-t01-fail-a.pdf): The text showing operator contains a reference to the .notdef glyph in Type1 font
 
 [veraPDF test suite 6-2-10-9-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.9%20Use%20of%20.notdef%20glyph/veraPDF%20test%20suite%206-2-10-9-t01-fail-b.pdf): The text showing operator contains a reference to the .notdef glyph in TrueType font
@@ -3688,7 +3522,6 @@
 
 [veraPDF test suite 6-2-10-9-t01-fail-e.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.10%20Fonts/6.2.10.9%20Use%20of%20.notdef%20glyph/veraPDF%20test%20suite%206-2-10-9-t01-fail-e.pdf): The text showing operator contains a reference to the .notdef glyph in CIDFontType0 font; the text rendering mode is 3
 
-## PDF_A-4/6.2 Graphics/6.2.2 Content streams
 [veraPDF test suite 6-2-2-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.2%20Content%20streams/veraPDF%20test%20suite%206-2-2-t01-fail-a.pdf): Content stream contains operators not defined in ISO 32000-2:2020
 
 [veraPDF test suite 6-2-2-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.2%20Content%20streams/veraPDF%20test%20suite%206-2-2-t01-fail-b.pdf): A named XObject is present in the page resources dictionary and is referenced from the associated content stream; this XObject contains unknown operator in the content stream
@@ -3721,7 +3554,6 @@
 
 [veraPDF test suite 6-2-2-t04-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.2%20Content%20streams/veraPDF%20test%20suite%206-2-2-t04-pass-a.pdf): A named XObject present in a resources dictionary, but is not referenced from the associated content stream; this XObject contains unknown operator in the content stream
 
-## PDF_A-4/6.2 Graphics/6.2.3 Output intent
 [veraPDF test suite 6-2-3-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.3%20Output%20intent/veraPDF%20test%20suite%206-2-3-t01-fail-a.pdf): The S key in the OutputIntent dictionary contains an incorrect value
 
 [veraPDF test suite 6-2-3-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.3%20Output%20intent/veraPDF%20test%20suite%206-2-3-t01-fail-b.pdf): The document contains an OutputIntent with an invalid ICC profile
@@ -3746,8 +3578,6 @@
 
 [veraPDF test suite 6-2-3-t05-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.3%20Output%20intent/veraPDF%20test%20suite%206-2-3-t05-pass-a.pdf): File is a valid PDF/A-4 document: The page dictionary contains an OutputIntents key whose value is an array containing a PDF/A OutputIntent
 
-## PDF_A-4/6.2 Graphics/6.2.4 Colour spaces
-## PDF_A-4/6.2 Graphics/6.2.4 Colour spaces/6.2.4.2 ICCBased colour spaces
 [veraPDF test suite 6-2-4-2-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.2%20ICCBased%20colour%20spaces/veraPDF%20test%20suite%206-2-4-2-t01-pass-a.pdf): ICCBased colour space contains valid embedded ICC profile stream
 
 [veraPDF test suite 6-2-4-2-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.2%20ICCBased%20colour%20spaces/veraPDF%20test%20suite%206-2-4-2-t02-fail-a.pdf): ICCBased CMYK colour space is used for rendering; Overprint mode (OPM) is set to 1 in the ExtGState dictionary, overprinting for stroke is set to true
@@ -3784,7 +3614,6 @@
 
 [veraPDF test suite 6-2-4-2-t03-pass-e.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.2%20ICCBased%20colour%20spaces/veraPDF%20test%20suite%206-2-4-2-t03-pass-e.pdf): Different CMYK profiles with non-zero Profile ID values are used in the document: as colorspace in content stream and as output profile in OutputIntents
 
-## PDF_A-4/6.2 Graphics/6.2.4 Colour spaces/6.2.4.3 Uncalibrated -Device colour spaces
 [veraPDF test suite 6-2-4-3-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.3%20Uncalibrated%20-Device%20colour%20spaces/veraPDF%20test%20suite%206-2-4-3-t01-fail-a.pdf): DeviceRGB colour space is used for path drawing on the page; Document doesn't contain GTS_PDFA1 OutputIntent
 
 [veraPDF test suite 6-2-4-3-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.3%20Uncalibrated%20-Device%20colour%20spaces/veraPDF%20test%20suite%206-2-4-3-t01-fail-b.pdf): DeviceRGB colour space is used for path drawing on the page; PDF/A-1 OutputIntent uses a CMYK-based output ICC profile
@@ -3939,7 +3768,6 @@
 
 [veraPDF test suite 6-2-4-3-t04-pass-i.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.3%20Uncalibrated%20-Device%20colour%20spaces/veraPDF%20test%20suite%206-2-4-3-t04-pass-i.pdf): DeviceCMYK color space is used for rendering; the transparency group XObject contains ICCBasedCMYK color space; the page transparency group contains DeviceRGB color space; the PDF/A-1 OutputIntent uses an RGB-based output ICC profile
 
-## PDF_A-4/6.2 Graphics/6.2.4 Colour spaces/6.2.4.4 Separation and DeviceN colour spaces
 [veraPDF test suite 6-2-4-4-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.4%20Separation%20and%20DeviceN%20colour%20spaces/veraPDF%20test%20suite%206-2-4-4-t01-fail-a.pdf): DeviceN color space with DeviceCMYK alternate is used for rendering; Document doesn't contain GTS_PDFA1 OutputIntent
 
 [veraPDF test suite 6-2-4-4-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.4%20Separation%20and%20DeviceN%20colour%20spaces/veraPDF%20test%20suite%206-2-4-4-t01-fail-b.pdf): DeviceN color space with DeviceCMYK alternate is used in presence of RGB-based output ICC profile
@@ -3998,7 +3826,6 @@
 
 [veraPDF test suite 6-2-4-4-t03-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.4%20Separation%20and%20DeviceN%20colour%20spaces/veraPDF%20test%20suite%206-2-4-4-t03-pass-a.pdf): The Separation arrays with the same name use identical alternateSpace and tintTransform
 
-## PDF_A-4/6.2 Graphics/6.2.4 Colour spaces/6.2.4.5 Indexed and Pattern colour spaces
 [veraPDF test suite 6-2-4-5-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.5%20Indexed%20and%20Pattern%20colour%20spaces/veraPDF%20test%20suite%206-2-4-5-t01-fail-a.pdf): DeviceRGB is used as a base colour space in an Indexed colour space; Document doesn't contain GTS_PDFA1 OutputIntent
 
 [veraPDF test suite 6-2-4-5-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.5%20Indexed%20and%20Pattern%20colour%20spaces/veraPDF%20test%20suite%206-2-4-5-t01-fail-b.pdf): DeviceRGB is used as a base colour space in an Indexed colour space; Document contain CMYK-based output ICC profile
@@ -4017,7 +3844,6 @@
 
 [veraPDF test suite 6-2-4-5-t01-pass-f.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.5%20Indexed%20and%20Pattern%20colour%20spaces/veraPDF%20test%20suite%206-2-4-5-t01-pass-f.pdf): DeviceN color space with CalRGB alternate is used as a base colour space in an Indexed color space
 
-## PDF_A-4/6.2 Graphics/6.2.5 Extended graphics state
 [veraPDF test suite 6-2-5-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.5%20Extended%20graphics%20state/veraPDF%20test%20suite%206-2-5-t01-fail-a.pdf): The ExtGState dictionary contains the TR key
 
 [veraPDF test suite 6-2-5-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.5%20Extended%20graphics%20state/veraPDF%20test%20suite%206-2-5-t01-fail-b.pdf): The ExtGState dictionary contains the HTO key
@@ -4042,8 +3868,6 @@
 
 [veraPDF test suite 6-2-5-t05-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.5%20Extended%20graphics%20state/veraPDF%20test%20suite%206-2-5-t05-pass-a.pdf):  There are components in a Type 5 halftone dictionary representing colorants Cyan, Magenta, Yellow, Black; the TransferFunction key is not present in a halftone dictionary
 
-## PDF_A-4/6.2 Graphics/6.2.7 Images
-## PDF_A-4/6.2 Graphics/6.2.7 Images/6.2.7.1 General
 [veraPDF test suite 6-2-7-1-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.7%20Images/6.2.7.1%20General/veraPDF%20test%20suite%206-2-7-1-t01-fail-a.pdf): An Image dictionary contains the Alternates key
 
 [veraPDF test suite 6-2-7-1-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.7%20Images/6.2.7.1%20General/veraPDF%20test%20suite%206-2-7-1-t02-fail-a.pdf): An Image dictionary contains the OPI key
@@ -4056,14 +3880,10 @@
 
 [veraPDF test suite 6-2-7-1-t03-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.7%20Images/6.2.7.1%20General/veraPDF%20test%20suite%206-2-7-1-t03-pass-b.pdf): Inline image contains the I key, which has value false
 
-## PDF_A-4/6.2 Graphics/6.2.8 XObjects
-## PDF_A-4/6.2 Graphics/6.2.8 XObjects/6.2.8.1 Form XObjects
 [veraPDF test suite 6-2-8-1-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.8%20XObjects/6.2.8.1%20Form%20XObjects/veraPDF%20test%20suite%206-2-8-1-t01-fail-a.pdf): Document contains a form XObject dictionary with the OPI key
 
-## PDF_A-4/6.2 Graphics/6.2.8 XObjects/6.2.8.2 Reference XObjects
 [veraPDF test suite 6-2-8-2-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.8%20XObjects/6.2.8.2%20Reference%20XObjects/veraPDF%20test%20suite%206-2-8-2-t01-fail-a.pdf): Document contains a reference XObject
 
-## PDF_A-4/6.2 Graphics/6.2.9 Transparency
 [veraPDF test suite 6-2-9-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.9%20Transparency/veraPDF%20test%20suite%206-2-9-t01-fail-a.pdf): The ExtGState contains the /ca key with value 0.5 and is used for rendering on the page. The page blending color space is not defined. The document does not contain any GTS_PDFA1 output intent.
 
 [veraPDF test suite 6-2-9-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.9%20Transparency/veraPDF%20test%20suite%206-2-9-t01-fail-b.pdf): The ExtGState contains the /CA key with value 0.5 and is used for rendering on the page. The page blending color space is not defined. The document does not contain any GTS_PDFA1 output intent.
@@ -4188,8 +4008,6 @@
 
 [veraPDF test suite 6-2-9-t07-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.2%20Graphics/6.2.9%20Transparency/veraPDF%20test%20suite%206-2-9-t07-pass-a.pdf):  A page contains a transparent object (Image XObject); the Transparency group on page level defines device-independ color space entry; PDF/A-1 OutputIntent uses an RGB-based output ICC profile
 
-## PDF_A-4/6.3 Annotations
-## PDF_A-4/6.3 Annotations/6.3.1 Annotation types
 [veraPDF test suite 6-3-1-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.3%20Annotations/6.3.1%20Annotation%20types/veraPDF%20test%20suite%206-3-1-t01-fail-a.pdf): Prohibited annotation type 'Sound' is used in the PDF document
 
 [veraPDF test suite 6-3-1-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.3%20Annotations/6.3.1%20Annotation%20types/veraPDF%20test%20suite%206-3-1-t01-fail-b.pdf): Prohibited annotation type 'Screen' is used in the PDF document
@@ -4204,7 +4022,6 @@
 
 [veraPDF test suite 6-3-1-t01-fail-g.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.3%20Annotations/6.3.1%20Annotation%20types/veraPDF%20test%20suite%206-3-1-t01-fail-g.pdf): The annotation with type not defined in ISO 32000-2:2020, 12.5.6.1 is used in the PDF document
 
-## PDF_A-4/6.3 Annotations/6.3.2 Annotation dictionaries
 [veraPDF test suite 6-3-2-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.3%20Annotations/6.3.2%20Annotation%20dictionaries/veraPDF%20test%20suite%206-3-2-t01-fail-a.pdf): The F key is missing in a Text annotation dictionary
 
 [veraPDF test suite 6-3-2-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.3%20Annotations/6.3.2%20Annotation%20dictionaries/veraPDF%20test%20suite%206-3-2-t01-fail-b.pdf): The F key is missing in a Link annotation dictionary
@@ -4261,7 +4078,6 @@
 
 [veraPDF test suite 6-3-2-t02-fail-e.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.3%20Annotations/6.3.2%20Annotation%20dictionaries/veraPDF%20test%20suite%206-3-2-t02-fail-e.pdf): The annotation dictionary contains F key which ToggleNoView flag bit is set to 1
 
-## PDF_A-4/6.3 Annotations/6.3.3 Annotation appearances
 [veraPDF test suite 6-3-3-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.3%20Annotations/6.3.3%20Annotation%20appearances/veraPDF%20test%20suite%206-3-3-t01-fail-a.pdf): The Text annotation has no appearance dictionary
 
 [veraPDF test suite 6-3-3-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.3%20Annotations/6.3.3%20Annotation%20appearances/veraPDF%20test%20suite%206-3-3-t01-fail-b.pdf): The Redact annotation has no appearance dictionary
@@ -4316,8 +4132,6 @@
 
 [veraPDF test suite 6-3-3-t02-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.3%20Annotations/6.3.3%20Annotation%20appearances/veraPDF%20test%20suite%206-3-3-t02-pass-b.pdf): Widget annotation has FT key with a value of Tx, the value of the N key is an appearance stream
 
-## PDF_A-4/6.4 Interactive forms
-## PDF_A-4/6.4 Interactive forms/6.4.1 General
 [veraPDF test suite 6-4-1-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.4%20Interactive%20forms/6.4.1%20General/veraPDF%20test%20suite%206-4-1-t01-fail-a.pdf): A Widget annotation dictionary contains the A key
 
 [veraPDF test suite 6-4-1-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.4%20Interactive%20forms/6.4.1%20General/veraPDF%20test%20suite%206-4-1-t01-pass-a.pdf): A Widget annotation dictionary contains the AA key
@@ -4328,13 +4142,10 @@
 
 [veraPDF test suite 6-4-1-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.4%20Interactive%20forms/6.4.1%20General/veraPDF%20test%20suite%206-4-1-t02-pass-a.pdf): The NeedAppearances flag of the interactive form dictionary has value false
 
-## PDF_A-4/6.4 Interactive forms/6.4.2 XFA forms
 [veraPDF test suite 6-4-2-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.4%20Interactive%20forms/6.4.2%20XFA%20forms/veraPDF%20test%20suite%206-4-2-t01-fail-a.pdf): The document's interactive form dictionary contains the XFA key
 
 [veraPDF test suite 6-4-2-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.4%20Interactive%20forms/6.4.2%20XFA%20forms/veraPDF%20test%20suite%206-4-2-t01-fail-b.pdf): The document Catalog contains the NeedsRendering key
 
-## PDF_A-4/6.6 Action
-## PDF_A-4/6.6 Action/6.6.1 General
 [veraPDF test suite 6-6-1-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.6%20Action/6.6.1%20General/veraPDF%20test%20suite%206-6-1-t01-fail-a.pdf): A Launch action is used in the document
 
 [veraPDF test suite 6-6-1-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.6%20Action/6.6.1%20General/veraPDF%20test%20suite%206-6-1-t01-fail-b.pdf): A Sound action is used in the document
@@ -4367,7 +4178,6 @@
 
 [veraPDF test suite 6-6-1-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.6%20Action/6.6.1%20General/veraPDF%20test%20suite%206-6-1-t02-pass-a.pdf): Bookmarks contain permitted Named actions
 
-## PDF_A-4/6.6 Action/6.6.3 Trigger events
 [veraPDF test suite 6-6-3-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.6%20Action/6.6.3%20Trigger%20events/veraPDF%20test%20suite%206-6-3-t01-fail-a.pdf): The document's catalog dictionary includes the AA entry with WS key
 
 [veraPDF test suite 6-6-3-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.6%20Action/6.6.3%20Trigger%20events/veraPDF%20test%20suite%206-6-3-t01-fail-b.pdf): The page dictionary includes the AA entry with O key
@@ -4384,9 +4194,6 @@
 
 [veraPDF test suite 6-6-3-t01-pass-e.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.6%20Action/6.6.3%20Trigger%20events/veraPDF%20test%20suite%206-6-3-t01-pass-e.pdf): An annotation dictionary includes an AA entry with Bl key
 
-## PDF_A-4/6.7 Metadata
-## PDF_A-4/6.7 Metadata/6.7.2 Metadata streams
-## PDF_A-4/6.7 Metadata/6.7.2 Metadata streams/6.7.2.1 General
 [veraPDF test suite 6-7-2-1-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.7%20Metadata/6.7.2%20Metadata%20streams/6.7.2.1%20General/veraPDF%20test%20suite%206-7-2-1-t01-fail-a.pdf): The Metadata key is missing in the Catalog dictionary
 
 [veraPDF test suite 6-7-2-1-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.7%20Metadata/6.7.2%20Metadata%20streams/6.7.2.1%20General/veraPDF%20test%20suite%206-7-2-1-t01-fail-b.pdf): The bytes attribute is used in the header of an XMP packet
@@ -4397,7 +4204,6 @@
 
 [veraPDF test suite 6-7-2-1-t01-fail-e.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.7%20Metadata/6.7.2%20Metadata%20streams/6.7.2.1%20General/veraPDF%20test%20suite%206-7-2-1-t01-fail-e.pdf): The XMP package is not encoded as UTF-8
 
-## PDF_A-4/6.7 Metadata/6.7.3 Version identification
 [veraPDF test suite 6-7-3-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.7%20Metadata/6.7.3%20Version%20identification/veraPDF%20test%20suite%206-7-3-t01-fail-a.pdf): Wrong namespace is used for PDF/A Identification Schema
 
 [veraPDF test suite 6-7-3-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.7%20Metadata/6.7.3%20Version%20identification/veraPDF%20test%20suite%206-7-3-t01-fail-b.pdf): Wrong prefix is used for a PDF/A Identification Schema
@@ -4416,14 +4222,12 @@
 
 [veraPDF test suite 6-7-3-t01-fail-i.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.7%20Metadata/6.7.3%20Version%20identification/veraPDF%20test%20suite%206-7-3-t01-fail-i.pdf): "conformance" property is present in the PDF/A identification schema
 
-## PDF_A-4/6.7 Metadata/6.7.5 File provenance information
 [veraPDF test suite 6-7-5-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.7%20Metadata/6.7.5%20File%20provenance%20information/veraPDF%20test%20suite%206-7-5-t01-pass-a.pdf): The xmpMM:History property is used inside the XMP metadata stream; action and when fields are specified
 
 [veraPDF test suite 6-7-5-t01-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.7%20Metadata/6.7.5%20File%20provenance%20information/veraPDF%20test%20suite%206-7-5-t01-pass-b.pdf): The xmpMM:History property is used inside the XMP metadata stream; when field is not specified
 
 [veraPDF test suite 6-7-5-t01-pass-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.7%20Metadata/6.7.5%20File%20provenance%20information/veraPDF%20test%20suite%206-7-5-t01-pass-c.pdf): The xmpMM:History property is used inside the XMP metadata stream; action field is not specified
 
-## PDF_A-4/6.9 Embedded files
 [veraPDF test suite 6-9-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.9%20Embedded%20files/veraPDF%20test%20suite%206-9-t01-fail-a.pdf): The embedded file stream dictionary includes invalid MIME type value for the Subtype key
 
 [veraPDF test suite 6-9-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.9%20Embedded%20files/veraPDF%20test%20suite%206-9-t02-fail-a.pdf): The embedded file's file specification dictionary does not contain UF key
@@ -4438,18 +4242,12 @@
 
 [veraPDF test suite 6-9-t04-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4/6.9%20Embedded%20files/veraPDF%20test%20suite%206-9-t04-fail-a.pdf): The document contains an embedded pdf file. The AFRelationship key is missing in a file specification dictionary
 
-## PDF_A-4e
-## PDF_A-4e/6.2 Graphics
-## PDF_A-4e/6.2 Graphics/6.2.4 Colour spaces
-## PDF_A-4e/6.2 Graphics/6.2.4 Colour spaces/6.2.4.1 General
 [veraPDF test suite 6-2-4-1-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4e/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.1%20General/veraPDF%20test%20suite%206-2-4-1-t01-fail-a.pdf): DeviceRGB colour space is used in 3D annotation; Document does't contain GTS_PDFA1 OutputIntent
 
 [veraPDF test suite 6-2-4-1-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4e/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.1%20General/veraPDF%20test%20suite%206-2-4-1-t01-pass-a.pdf): CalRGB colour space is used in 3D annotation; Document does't contain GTS_PDFA1 OutputIntent
 
 [veraPDF test suite 6-2-4-1-t01-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4e/6.2%20Graphics/6.2.4%20Colour%20spaces/6.2.4.1%20General/veraPDF%20test%20suite%206-2-4-1-t01-pass-b.pdf): ICCBased RGB colour space is used in 3D annotation; Document does't contain GTS_PDFA1 OutputIntent
 
-## PDF_A-4e/6.3 Annotations
-## PDF_A-4e/6.3 Annotations/6.3.1 Annotation types
 [veraPDF test suite 6-3-1-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4e/6.3%20Annotations/6.3.1%20Annotation%20types/veraPDF%20test%20suite%206-3-1-t01-fail-a.pdf): The Subtype entry in a 3D stream dictionary has a value which is not U3D or PRC
 
 [veraPDF test suite 6-3-1-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4e/6.3%20Annotations/6.3.1%20Annotation%20types/veraPDF%20test%20suite%206-3-1-t01-pass-a.pdf): The Subtype entry in a 3D stream dictionary has a value U3D
@@ -4460,24 +4258,18 @@
 
 [veraPDF test suite 6-3-1-t01-pass-d.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4e/6.3%20Annotations/6.3.1%20Annotation%20types/veraPDF%20test%20suite%206-3-1-t01-pass-d.pdf): Annotation type 'Rich Media' is used in the PDF document
 
-## PDF_A-4e/6.3 Annotations/6.3.2 Annotation dictionaries
 [veraPDF test suite 6-3-2-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4e/6.3%20Annotations/6.3.2%20Annotation%20dictionaries/veraPDF%20test%20suite%206-3-2-t01-fail-a.pdf): The F key is missing in a 3D annotation dictionary
 
 [veraPDF test suite 6-3-2-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4e/6.3%20Annotations/6.3.2%20Annotation%20dictionaries/veraPDF%20test%20suite%206-3-2-t01-fail-b.pdf): The F key is missing in a RichMedia annotation dictionary
 
-## PDF_A-4e/6.3 Annotations/6.3.3 Annotation appearances
 [veraPDF test suite 6-3-3-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4e/6.3%20Annotations/6.3.3%20Annotation%20appearances/veraPDF%20test%20suite%206-3-3-t01-fail-a.pdf): The 3D annotation has no appearance dictionary
 
 [veraPDF test suite 6-3-3-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4e/6.3%20Annotations/6.3.3%20Annotation%20appearances/veraPDF%20test%20suite%206-3-3-t01-fail-b.pdf): The RichMedia annotation has no appearance dictionary
 
-## PDF_A-4e/6.6 Action
-## PDF_A-4e/6.6 Action/6.6.1 General
 [veraPDF test suite 6-6-1-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4e/6.6%20Action/6.6.1%20General/veraPDF%20test%20suite%206-6-1-t01-pass-a.pdf): A SetOCGState action is used in the document
 
 [veraPDF test suite 6-6-1-t01-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4e/6.6%20Action/6.6.1%20General/veraPDF%20test%20suite%206-6-1-t01-pass-b.pdf): A GoTo3DView action is used in the document
 
-## PDF_A-4e/6.7 Metadata
-## PDF_A-4e/6.7 Metadata/6.7.3 Version identification
 [veraPDF test suite 6-7-3-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4e/6.7%20Metadata/6.7.3%20Version%20identification/veraPDF%20test%20suite%206-7-3-t01-fail-a.pdf): "conformance" property is empty in the PDF/A identification schema
 
 [veraPDF test suite 6-7-3-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4e/6.7%20Metadata/6.7.3%20Version%20identification/veraPDF%20test%20suite%206-7-3-t01-fail-b.pdf): Required "conformance" property is missing in the PDF/A identification schema
@@ -4486,22 +4278,14 @@
 
 [veraPDF test suite 6-7-3-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4e/6.7%20Metadata/6.7.3%20Version%20identification/veraPDF%20test%20suite%206-7-3-t01-pass-a.pdf): Required "conformance" property contains value E
 
-## PDF_A-4e/6.9 Embedded files
 [veraPDF test suite 6-9-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4e/6.9%20Embedded%20files/veraPDF%20test%20suite%206-9-t01-pass-a.pdf): The document contains embedded files: odp, pdf, binary file, png, xlsx
 
-## PDF_A-4f
-## PDF_A-4f/6.3 Annotations
-## PDF_A-4f/6.3 Annotations/6.3.1 Annotation types
 [veraPDF test suite 6-3-1-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4f/6.3%20Annotations/6.3.1%20Annotation%20types/veraPDF%20test%20suite%206-3-1-t01-pass-a.pdf): Annotation type 'FileAttachment' is used in the PDF document
 
-## PDF_A-4f/6.3 Annotations/6.3.2 Annotation dictionaries
 [veraPDF test suite 6-3-2-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4f/6.3%20Annotations/6.3.2%20Annotation%20dictionaries/veraPDF%20test%20suite%206-3-2-t01-fail-a.pdf): The F key is missing in a FileAttachment annotation dictionary
 
-## PDF_A-4f/6.3 Annotations/6.3.3 Annotation appearances
 [veraPDF test suite 6-3-3-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4f/6.3%20Annotations/6.3.3%20Annotation%20appearances/veraPDF%20test%20suite%206-3-3-t01-fail-a.pdf): The FileAttachment annotation has no appearance dictionary
 
-## PDF_A-4f/6.7 Metadata
-## PDF_A-4f/6.7 Metadata/6.7.3 Version identification
 [veraPDF test suite 6-7-3-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4f/6.7%20Metadata/6.7.3%20Version%20identification/veraPDF%20test%20suite%206-7-3-t01-fail-a.pdf): "conformance" property is empty in the PDF/A identification schema
 
 [veraPDF test suite 6-7-3-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4f/6.7%20Metadata/6.7.3%20Version%20identification/veraPDF%20test%20suite%206-7-3-t01-fail-b.pdf): Required "conformance" property is missing in the PDF/A identification schema
@@ -4510,7 +4294,6 @@
 
 [veraPDF test suite 6-7-3-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4f/6.7%20Metadata/6.7.3%20Version%20identification/veraPDF%20test%20suite%206-7-3-t01-pass-a.pdf): Required "conformance" property contains value F
 
-## PDF_A-4f/6.9 Embedded files
 [veraPDF test suite 6-9-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4f/6.9%20Embedded%20files/veraPDF%20test%20suite%206-9-t01-fail-a.pdf): The document does not contain an EmbeddedFiles key in the name dictionary of the document catalog dictionary
 
 [veraPDF test suite 6-9-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4f/6.9%20Embedded%20files/veraPDF%20test%20suite%206-9-t01-fail-b.pdf): The document does not contain name dictionary of the document catalog dictionary
@@ -4519,13 +4302,10 @@
 
 [veraPDF test suite 6-9-t01-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_A-4f/6.9%20Embedded%20files/veraPDF%20test%20suite%206-9-t01-pass-b.pdf): The document contains embedded files: pdf, txt
 
-## PDF_UA-1
-## PDF_UA-1/5 Version identification
 [5-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/5%20Version%20identification/5-t01-fail-a.pdf)
 [5-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/5%20Version%20identification/5-t01-pass-a.pdf)
 [5-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/5%20Version%20identification/5-t02-fail-a.pdf)
 [5-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/5%20Version%20identification/5-t02-pass-a.pdf)
-## PDF_UA-1/7.1 General
 [7.1-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t01-fail-a.pdf)
 [7.1-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t01-pass-a.pdf)
 [7.1-t01-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t01-pass-b.pdf)
@@ -4555,23 +4335,17 @@
 [7.1-t10-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t10-fail-a.pdf)
 [7.1-t10-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t10-fail-b.pdf)
 [7.1-t10-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.1%20General/7.1-t10-pass-a.pdf)
-## PDF_UA-1/7.10 Optional content
 [7.10-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.10%20Optional%20content/7.10-t01-fail-a.pdf)
 [7.10-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.10%20Optional%20content/7.10-t01-fail-b.pdf)
 [7.10-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.10%20Optional%20content/7.10-t01-pass-a.pdf)
 [7.10-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.10%20Optional%20content/7.10-t02-fail-a.pdf)
 [7.10-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.10%20Optional%20content/7.10-t02-pass-a.pdf)
-## PDF_UA-1/7.11 Embedded files
 [7.11-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.11%20Embedded%20files/7.11-t01-fail-a.pdf)
 [7.11-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.11%20Embedded%20files/7.11-t01-fail-b.pdf)
 [7.11-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.11%20Embedded%20files/7.11-t01-pass-a.pdf)
-## PDF_UA-1/7.15 XFA
 [7.15-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.15%20XFA/7.15-t01-fail-a.pdf)
-## PDF_UA-1/7.16 Security
 [7.16-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.16%20Security/7.16-t01-fail-a.pdf)
 [7.16-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.16%20Security/7.16-t01-pass-a.pdf)
-## PDF_UA-1/7.18 Annotations
-## PDF_UA-1/7.18 Annotations/7.18.1 General
 [7.18.1-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.1%20General/7.18.1-t01-fail-a.pdf)
 [7.18.1-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.1%20General/7.18.1-t01-pass-a.pdf)
 [7.18.1-t01-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.1%20General/7.18.1-t01-pass-b.pdf)
@@ -4596,37 +4370,28 @@
 [7.18.1-t03-pass-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.1%20General/7.18.1-t03-pass-c.pdf)
 [7.18.1-t03-pass-d.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.1%20General/7.18.1-t03-pass-d.pdf)
 [7.18.1-t03-pass-e.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.1%20General/7.18.1-t03-pass-e.pdf)
-## PDF_UA-1/7.18 Annotations/7.18.2 Annotation types
 [7.18.2-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.2%20Annotation%20types/7.18.2-t01-fail-a.pdf)
-## PDF_UA-1/7.18 Annotations/7.18.3 Tab order
 [7-18.3-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.3%20Tab%20order/7-18.3-t01-pass-a.pdf)
 [7.18.3-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.3%20Tab%20order/7.18.3-t01-fail-a.pdf)
 [7.18.3-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.3%20Tab%20order/7.18.3-t01-fail-b.pdf)
-## PDF_UA-1/7.18 Annotations/7.18.4 Forms
 [7.18.4-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.4%20Forms/7.18.4-t01-fail-a.pdf)
 [7.18.4-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.4%20Forms/7.18.4-t01-pass-a.pdf)
-## PDF_UA-1/7.18 Annotations/7.18.5 Links
 [7.18.5-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.5%20Links/7.18.5-t01-fail-a.pdf)
 [7.18.5-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.5%20Links/7.18.5-t01-pass-a.pdf)
 [7.18.5-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.5%20Links/7.18.5-t02-fail-a.pdf)
 [7.18.5-t02-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.5%20Links/7.18.5-t02-fail-b.pdf)
 [7.18.5-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.5%20Links/7.18.5-t02-pass-a.pdf)
-## PDF_UA-1/7.18 Annotations/7.18.6 Media
-## PDF_UA-1/7.18 Annotations/7.18.6 Media/7.18.6.2 Media clip data
 [7.18.6.2-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.6%20Media/7.18.6.2%20Media%20clip%20data/7.18.6.2-t01-fail-a.pdf)
 [7.18.6.2-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.6%20Media/7.18.6.2%20Media%20clip%20data/7.18.6.2-t01-pass-a.pdf)
 [7.18.6.2-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.6%20Media/7.18.6.2%20Media%20clip%20data/7.18.6.2-t02-fail-a.pdf)
 [7.18.6.2-t02-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.6%20Media/7.18.6.2%20Media%20clip%20data/7.18.6.2-t02-fail-b.pdf)
 [7.18.6.2-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.6%20Media/7.18.6.2%20Media%20clip%20data/7.18.6.2-t02-pass-a.pdf)
-## PDF_UA-1/7.18 Annotations/7.18.7 File Attachments
 [7.18.7-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.7%20File%20Attachments/7.18.7-t01-fail-a.pdf)
 [7.18.7-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.7%20File%20Attachments/7.18.7-t01-fail-b.pdf)
 [7.18.7-t01-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.7%20File%20Attachments/7.18.7-t01-fail-c.pdf)
 [7.18.7-t01-fail-d.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.7%20File%20Attachments/7.18.7-t01-fail-d.pdf)
 [7.18.7-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.7%20File%20Attachments/7.18.7-t01-pass-a.pdf)
-## PDF_UA-1/7.18 Annotations/7.18.8 PrinterMark
 [7.18.8-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.18%20Annotations/7.18.8%20PrinterMark/7.18.8-t01-fail-a.pdf)
-## PDF_UA-1/7.2 Text
 [7.2-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t02-fail-a.pdf)
 [7.2-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t02-pass-a.pdf)
 [7.2-t03-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t03-fail-a.pdf)
@@ -4753,14 +4518,10 @@
 [7.2-t36-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t36-fail-a.pdf)
 [7.2-t37-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t37-fail-a.pdf)
 [7.2-t38-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.2%20Text/7.2-t38-fail-a.pdf)
-## PDF_UA-1/7.20 XObjects
 [7.20-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.20%20XObjects/7.20-t01-fail-a.pdf)
 [7.20-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.20%20XObjects/7.20-t01-pass-a.pdf)
 [7.20-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.20%20XObjects/7.20-t02-fail-a.pdf)
 [7.20-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.20%20XObjects/7.20-t02-pass-a.pdf)
-## PDF_UA-1/7.21 Fonts
-## PDF_UA-1/7.21 Fonts/7.21.3 Composite fonts
-## PDF_UA-1/7.21 Fonts/7.21.3 Composite fonts/7.21.3.1 General
 [7.21.3.1-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.3%20Composite%20fonts/7.21.3.1%20General/7.21.3.1-t01-fail-a.pdf)
 [7.21.3.1-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.3%20Composite%20fonts/7.21.3.1%20General/7.21.3.1-t01-fail-b.pdf)
 [7.21.3.1-t01-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.3%20Composite%20fonts/7.21.3.1%20General/7.21.3.1-t01-fail-c.pdf)
@@ -4768,12 +4529,10 @@
 [7.21.3.1-t01-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.3%20Composite%20fonts/7.21.3.1%20General/7.21.3.1-t01-pass-b.pdf)
 [7.21.3.1-t01-pass-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.3%20Composite%20fonts/7.21.3.1%20General/7.21.3.1-t01-pass-c.pdf)
 [7.21.3.1-t01-pass-d.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.3%20Composite%20fonts/7.21.3.1%20General/7.21.3.1-t01-pass-d.pdf)
-## PDF_UA-1/7.21 Fonts/7.21.3 Composite fonts/7.21.3.2 CIDFonts
 [7.21.3.2-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.3%20Composite%20fonts/7.21.3.2%20CIDFonts/7.21.3.2-t01-fail-a.pdf)
 [7.21.3.2-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.3%20Composite%20fonts/7.21.3.2%20CIDFonts/7.21.3.2-t01-fail-b.pdf)
 [7.21.3.2-t01-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.3%20Composite%20fonts/7.21.3.2%20CIDFonts/7.21.3.2-t01-fail-c.pdf)
 [7.21.3.2-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.3%20Composite%20fonts/7.21.3.2%20CIDFonts/7.21.3.2-t01-pass-a.pdf)
-## PDF_UA-1/7.21 Fonts/7.21.3 Composite fonts/7.21.3.3 CMaps
 [7.21.3.3-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.3%20Composite%20fonts/7.21.3.3%20CMaps/7.21.3.3-t01-fail-a.pdf)
 [7.21.3.3-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.3%20Composite%20fonts/7.21.3.3%20CMaps/7.21.3.3-t01-pass-a.pdf)
 [7.21.3.3-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.3%20Composite%20fonts/7.21.3.3%20CMaps/7.21.3.3-t02-fail-a.pdf)
@@ -4781,20 +4540,15 @@
 [7.21.3.3-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.3%20Composite%20fonts/7.21.3.3%20CMaps/7.21.3.3-t02-pass-a.pdf)
 [7.21.3.3-t03-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.3%20Composite%20fonts/7.21.3.3%20CMaps/7.21.3.3-t03-fail-a.pdf)
 [7.21.3.3-t03-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.3%20Composite%20fonts/7.21.3.3%20CMaps/7.21.3.3-t03-pass-a.pdf)
-## PDF_UA-1/7.21 Fonts/7.21.4 Embedding
-## PDF_UA-1/7.21 Fonts/7.21.4 Embedding/7.21.4.1 General
 [7.21.4.1-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.4%20Embedding/7.21.4.1%20General/7.21.4.1-t01-fail-a.pdf)
 [7.21.4.1-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.4%20Embedding/7.21.4.1%20General/7.21.4.1-t01-pass-a.pdf)
-## PDF_UA-1/7.21 Fonts/7.21.4 Embedding/7.21.4.2 Subset embedding
 [7.21.4.2-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.4%20Embedding/7.21.4.2%20Subset%20embedding/7.21.4.2-t01-fail-a.pdf)
 [7.21.4.2-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.4%20Embedding/7.21.4.2%20Subset%20embedding/7.21.4.2-t01-fail-b.pdf)
 [7.21.4.2-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.4%20Embedding/7.21.4.2%20Subset%20embedding/7.21.4.2-t01-pass-a.pdf)
 [7.21.4.2-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.4%20Embedding/7.21.4.2%20Subset%20embedding/7.21.4.2-t02-fail-a.pdf)
 [7.21.4.2-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.4%20Embedding/7.21.4.2%20Subset%20embedding/7.21.4.2-t02-pass-a.pdf)
-## PDF_UA-1/7.21 Fonts/7.21.5 Font metrics
 [7.21.5-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.5%20Font%20metrics/7.21.5-t01-fail-a.pdf)
 [7.21.5-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.5%20Font%20metrics/7.21.5-t01-pass-a.pdf)
-## PDF_UA-1/7.21 Fonts/7.21.6 Character encodings
 [7.21.6-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.6%20Character%20encodings/7.21.6-t02-fail-a.pdf)
 [7.21.6-t02-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.6%20Character%20encodings/7.21.6-t02-fail-b.pdf)
 [7.21.6-t02-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.6%20Character%20encodings/7.21.6-t02-fail-c.pdf)
@@ -4805,7 +4559,6 @@
 [7.21.6-t02-pass-d.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.6%20Character%20encodings/7.21.6-t02-pass-d.pdf)
 [7.21.6-t03-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.6%20Character%20encodings/7.21.6-t03-fail-a.pdf)
 [7.21.6-t03-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.6%20Character%20encodings/7.21.6-t03-pass-a.pdf)
-## PDF_UA-1/7.21 Fonts/7.21.7 Unicode character maps
 [7.21.7-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.7%20Unicode%20character%20maps/7.21.7-t01-fail-a.pdf)
 [7.21.7-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.7%20Unicode%20character%20maps/7.21.7-t01-pass-a.pdf)
 [7.21.7-t01-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.7%20Unicode%20character%20maps/7.21.7-t01-pass-b.pdf)
@@ -4814,23 +4567,18 @@
 [7.21.7-t02-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.7%20Unicode%20character%20maps/7.21.7-t02-fail-b.pdf)
 [7.21.7-t02-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.7%20Unicode%20character%20maps/7.21.7-t02-fail-c.pdf)
 [7.21.7-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.7%20Unicode%20character%20maps/7.21.7-t02-pass-a.pdf)
-## PDF_UA-1/7.21 Fonts/7.21.8 Use of .notdef glyph
 [7.21.8-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.21%20Fonts/7.21.8%20Use%20of%20.notdef%20glyph/7.21.8-t01-fail-a.pdf)
-## PDF_UA-1/7.3 Graphics
 [7.3-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.3%20Graphics/7.3-t01-fail-a.pdf)
 [7.3-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.3%20Graphics/7.3-t01-fail-b.pdf)
 [7.3-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.3%20Graphics/7.3-t01-pass-a.pdf)
 [7.3-t01-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.3%20Graphics/7.3-t01-pass-b.pdf)
 [7.3-t01-pass-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.3%20Graphics/7.3-t01-pass-c.pdf)
-## PDF_UA-1/7.4 Headings
-## PDF_UA-1/7.4 Headings/7.4.2 Numbered headings
 [7.4.2-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.4%20Headings/7.4.2%20Numbered%20headings/7.4.2-t01-fail-a.pdf)
 [7.4.2-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.4%20Headings/7.4.2%20Numbered%20headings/7.4.2-t01-fail-b.pdf)
 [7.4.2-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.4%20Headings/7.4.2%20Numbered%20headings/7.4.2-t01-pass-a.pdf)
 [7.4.2-t01-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.4%20Headings/7.4.2%20Numbered%20headings/7.4.2-t01-pass-b.pdf)
 [7.4.2-t01-pass-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.4%20Headings/7.4.2%20Numbered%20headings/7.4.2-t01-pass-c.pdf)
 [7.4.2-t01-pass-d.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.4%20Headings/7.4.2%20Numbered%20headings/7.4.2-t01-pass-d.pdf)
-## PDF_UA-1/7.4 Headings/7.4.4 Unnumbered headings
 [7.4.4-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.4%20Headings/7.4.4%20Unnumbered%20headings/7.4.4-t01-fail-a.pdf)
 [7.4.4-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.4%20Headings/7.4.4%20Unnumbered%20headings/7.4.4-t01-pass-a.pdf)
 [7.4.4-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.4%20Headings/7.4.4%20Unnumbered%20headings/7.4.4-t02-fail-a.pdf)
@@ -4839,27 +4587,23 @@
 [7.4.4-t02-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.4%20Headings/7.4.4%20Unnumbered%20headings/7.4.4-t02-pass-b.pdf)
 [7.4.4-t03-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.4%20Headings/7.4.4%20Unnumbered%20headings/7.4.4-t03-fail-a.pdf)
 [7.4.4-t03-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.4%20Headings/7.4.4%20Unnumbered%20headings/7.4.4-t03-fail-b.pdf)
-## PDF_UA-1/7.5 Tables
 [7.5-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.5%20Tables/7.5-t01-fail-a.pdf)
 [7.5-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.5%20Tables/7.5-t01-fail-b.pdf)
 [7.5-t01-fail-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.5%20Tables/7.5-t01-fail-c.pdf)
 [7.5-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.5%20Tables/7.5-t01-pass-a.pdf)
 [7.5-t01-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.5%20Tables/7.5-t01-pass-b.pdf)
 [7.5-t01-pass-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.5%20Tables/7.5-t01-pass-c.pdf)
-## PDF_UA-1/7.7 Mathematical expressions
 [7.7-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.7%20Mathematical%20expressions/7.7-t01-fail-a.pdf)
 [7.7-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.7%20Mathematical%20expressions/7.7-t01-fail-b.pdf)
 [7.7-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.7%20Mathematical%20expressions/7.7-t01-pass-a.pdf)
 [7.7-t01-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.7%20Mathematical%20expressions/7.7-t01-pass-b.pdf)
 [7.7-t01-pass-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.7%20Mathematical%20expressions/7.7-t01-pass-c.pdf)
-## PDF_UA-1/7.9 Notes and references
 [7.9-t01-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.9%20Notes%20and%20references/7.9-t01-fail-a.pdf)
 [7.9-t01-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.9%20Notes%20and%20references/7.9-t01-fail-b.pdf)
 [7.9-t01-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.9%20Notes%20and%20references/7.9-t01-pass-a.pdf)
 [7.9-t02-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.9%20Notes%20and%20references/7.9-t02-fail-a.pdf)
 [7.9-t02-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/PDF_UA-1/7.9%20Notes%20and%20references/7.9-t02-pass-a.pdf)
-## README.m
-## TWG test files
+ README.m
 [TWG test suite A001-pdfa1-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/TWG%20test%20files/TWG%20test%20suite%20A001-pdfa1-fail-a.pdf): Number value out of range. Contains 60000.1 Tz in page content stream
 
 [TWG test suite A001-pdfa1-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/TWG%20test%20files/TWG%20test%20suite%20A001-pdfa1-fail-b.pdf): Number value out of range. Contains /Font [12 0 R 60000.1] in ExtGState dictionary
@@ -5013,27 +4757,4 @@ ISO WG Resolution: : Semantic meaning of the XMP property "PlanarConfiguration" 
 
 [TWG test suite A027-pdfa3-pass-g.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/TWG%20test%20files/TWG%20test%20suite%20A027-pdfa3-pass-g.pdf): The PDF document contain embedded file. The AFRelationship key has value Undefined in a file specification dictionary. AF key is defined in the annotation dictionary
 
-[TWG test suite A028-pdfa2-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/TWG%20test%20files/TWG%20test%20suite%20A028-pdfa2-fail-a.pdf): A colored tiling pattern uses the DeviceCMYK color space. The document does not contain output intent. The page content stream, where the pattern is used, defines DefaultCMYK entry pointing to an ICC-based color space
-
-[TWG test suite A028-pdfa2-fail-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/TWG%20test%20files/TWG%20test%20suite%20A028-pdfa2-fail-b.pdf): Both the first and the second page have the identical page content, which uses the DeviceRGB color space. In addition, the first page has DefaultRGB key defined pointing to an ICCBased color space. The output intent is not defined. It is expected that the document fails, but all errors are located only on the second page.
-
-[TWG test suite A028-pdfa2-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/TWG%20test%20files/TWG%20test%20suite%20A028-pdfa2-pass-a.pdf): DeviceCMYK colour space is used for path drawing on the page; DefaultCMYK key is defined ans refers to an ICCBased CMYK colorspace; Document doesn't contain a GTS_PDFA1 OutputIntent
-
-[TWG test suite A028-pdfa2-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/TWG%20test%20files/TWG%20test%20suite%20A028-pdfa2-pass-b.pdf): DeviceRGB colour space is used for a inline image; the PDF/A-1 OutputIntent uses a CMYK-based output ICC profile; DefaultRGB uses and ICCBased RGB colorspace
-
-[TWG test suite A029-pdfa2-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/TWG%20test%20files/TWG%20test%20suite%20A029-pdfa2-fail-a.pdf): The pdfaSchema:valueType and pdfaType:field entries are present in PDF/A Extension Schema Container Schema; The pdfaType:description entry is missing
-
-[TWG test suite A029-pdfa2-pass-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/TWG%20test%20files/TWG%20test%20suite%20A029-pdfa2-pass-a.pdf): The pdfaSchema:valueType and pdfaType:field entries are missing in PDF/A Extension Schema Container Schema
-
-[TWG test suite A029-pdfa2-pass-b.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/TWG%20test%20files/TWG%20test%20suite%20A029-pdfa2-pass-b.pdf): The pdfaSchema:valueType and pdfaType:field entries are missing in PDF/A Extension Schema Container Schema; The custom property uses a simple value type
-
-[TWG test suite A029-pdfa2-pass-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/TWG%20test%20files/TWG%20test%20suite%20A029-pdfa2-pass-c.pdf): The pdfaSchema:valueType, pdfaType:field and pdfaType:description entries are present in PDF/A Extension Schema Container Schema
-
-[TWG test suite A029-pdfa2-pass-d.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/TWG%20test%20files/TWG%20test%20suite%20A029-pdfa2-pass-d.pdf): The pdfaSchema:valueType and pdfaType:description entries are present in PDF/A Extension Schema Container Schema; The pdfaType:field enrty is missing
-
-## Undefined
-[veraPDF test suite 6-2-3-2-t01-undefined-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/Undefined/veraPDF%20test%20suite%206-2-3-2-t01-undefined-a.pdf): Required N key is missing in the ICCBased colour space
-
-[veraPDF test suite 6-2-3-3-t03-undefined-c.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/Undefined/veraPDF%20test%20suite%206-2-3-3-t03-undefined-c.pdf): A colored tiling pattern uses the DeviceCMYK color space. The document does not contain output intent. The page content stream, where the pattern is used, defines DefaultCMYK entry pointing to an ICC-based color space
-
-[veraPDF test
+[TWG test suite A028-pdfa2-fail-a.pdf](https://raw.githubusercontent.com/veraPDF/veraPDF-corpus/staging/TWG%20test%20files/TWG%20test%20suite%20A028-pdfa2-fail-a.pd
